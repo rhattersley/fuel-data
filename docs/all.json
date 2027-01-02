@@ -826,16 +826,16 @@
         "price_last_updated": "2026-12-22T15:55:41.000Z"
       },
       "E10": {
-        "price": 147.9,
-        "price_last_updated": "2026-12-23T11:00:35.000Z"
+        "price": 146.9,
+        "price_last_updated": "2027-01-02T09:20:45.000Z"
       },
       "B7_STANDARD": {
         "price": 177.9,
         "price_last_updated": "2026-12-29T10:05:17.000Z"
       },
       "B7_PREMIUM": {
-        "price": 194.9,
-        "price_last_updated": "2026-12-29T10:05:17.000Z"
+        "price": 193.9,
+        "price_last_updated": "2027-01-02T09:20:19.000Z"
       }
     }
   },
@@ -1922,12 +1922,12 @@
         "price_last_updated": "2026-11-26T08:23:54.000Z"
       },
       "E10": {
-        "price": 143.7,
-        "price_last_updated": "2026-12-19T16:34:59.000Z"
+        "price": 143.9,
+        "price_last_updated": "2027-01-02T15:24:11.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.7,
-        "price_last_updated": "2026-12-19T08:01:53.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T15:24:11.000Z"
       },
       "B7_PREMIUM": {
         "price": 219.9,
@@ -1966,20 +1966,20 @@
     "node_id": "02827749a8677d8d752b4ed0584785dab3621daa965271f316a8c1eb4a27888c",
     "prices": {
       "E5": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-24T09:14:01.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T10:52:27.000Z"
       },
       "E10": {
-        "price": 146.9,
-        "price_last_updated": "2026-12-24T09:14:01.000Z"
+        "price": 145.9,
+        "price_last_updated": "2027-01-02T10:52:27.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-30T11:52:26.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T10:52:27.000Z"
       },
       "B7_PREMIUM": {
-        "price": 206.9,
-        "price_last_updated": "2026-12-30T11:52:26.000Z"
+        "price": 205.9,
+        "price_last_updated": "2027-01-02T10:52:27.000Z"
       }
     }
   },
@@ -2128,12 +2128,12 @@
         "price_last_updated": "2026-12-20T21:05:38.000Z"
       },
       "E10": {
-        "price": 146.9,
-        "price_last_updated": "2026-12-20T21:05:43.000Z"
+        "price": 145.9,
+        "price_last_updated": "2027-01-02T08:45:42.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-20T21:05:43.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T08:45:22.000Z"
       },
       "B7_PREMIUM": {
         "price": 194.9,
@@ -2798,8 +2798,8 @@
     "node_id": "039e649ade312ae4280ea0e6910b084cc9d877613696351a4783c6220ce3c4d3",
     "prices": {
       "E5": {
-        "price": 175,
-        "price_last_updated": "2026-11-28T08:02:11.000Z"
+        "price": 169,
+        "price_last_updated": "2027-01-02T09:05:42.000Z"
       },
       "E10": {
         "price": 144,
@@ -3618,12 +3618,12 @@
         "price_last_updated": "2026-12-31T23:05:48.000Z"
       },
       "B7_STANDARD": {
-        "price": 173.9,
-        "price_last_updated": "2026-12-31T23:05:53.000Z"
+        "price": 172.9,
+        "price_last_updated": "2027-01-02T12:40:35.000Z"
       },
       "B7_PREMIUM": {
-        "price": 191.9,
-        "price_last_updated": "2026-12-31T23:05:48.000Z"
+        "price": 190.9,
+        "price_last_updated": "2027-01-02T12:40:35.000Z"
       }
     }
   },
@@ -3692,8 +3692,8 @@
         "price_last_updated": "2026-12-08T09:33:04.000Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2026-12-29T11:51:04.000Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T12:01:02.000Z"
       },
       "B7_STANDARD": {
         "price": 173.9,
@@ -4952,8 +4952,8 @@
         "price_last_updated": "2026-12-24T07:48:41.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2027-01-01T08:07:58.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T07:41:32.000Z"
       }
     }
   },
@@ -6802,8 +6802,8 @@
         "price_last_updated": "2026-12-17T08:37:20.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-22T06:11:46.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T07:13:44.000Z"
       }
     }
   },
@@ -6904,16 +6904,16 @@
     "node_id": "0967fda2d694c92effd38aa06705925e662f7e1ade729dedc0162eaf3b97724e",
     "prices": {
       "E5": {
-        "price": 156.9,
-        "price_last_updated": "2026-12-30T07:56:29.623Z"
+        "price": 155.9,
+        "price_last_updated": "2027-01-02T08:00:27.407Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-30T07:56:29.623Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T08:00:27.407Z"
       },
       "B7_STANDARD": {
-        "price": 180.9,
-        "price_last_updated": "2026-12-30T07:56:29.623Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T08:00:27.407Z"
       }
     }
   },
@@ -10414,8 +10414,8 @@
         "price_last_updated": "2026-12-17T11:14:51.000Z"
       },
       "B7_STANDARD": {
-        "price": 166.9,
-        "price_last_updated": "2026-12-17T11:14:51.000Z"
+        "price": 164.9,
+        "price_last_updated": "2027-01-02T13:30:02.000Z"
       }
     }
   },
@@ -11142,12 +11142,12 @@
     "node_id": "0f5af7e4caed2f967e22666fe8d6f30dcbab90e00b5a1cf7b321a036334743b8",
     "prices": {
       "E10": {
-        "price": 136.9,
-        "price_last_updated": "2026-12-29T17:18:19.000Z"
+        "price": 139.9,
+        "price_last_updated": "2027-01-02T14:31:08.000Z"
       },
       "B7_STANDARD": {
-        "price": 169.9,
-        "price_last_updated": "2026-12-29T17:18:42.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T14:31:19.000Z"
       }
     }
   },
@@ -13470,8 +13470,8 @@
         "price_last_updated": "2026-12-30T15:42:38.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-29T15:47:07.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T12:19:58.000Z"
       }
     }
   },
@@ -13706,8 +13706,8 @@
         "price_last_updated": "2026-12-18T13:49:36.000Z"
       },
       "B7_STANDARD": {
-        "price": 171.9,
-        "price_last_updated": "2026-12-31T18:27:49.000Z"
+        "price": 169.9,
+        "price_last_updated": "2027-01-02T13:33:16.000Z"
       },
       "B7_PREMIUM": {
         "price": 190.9,
@@ -14278,12 +14278,12 @@
         "price_last_updated": "2026-12-24T12:30:41.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-24T12:30:41.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T06:52:53.000Z"
       },
       "B7_PREMIUM": {
-        "price": 191.9,
-        "price_last_updated": "2026-12-24T12:30:41.000Z"
+        "price": 190.9,
+        "price_last_updated": "2027-01-02T06:52:53.000Z"
       }
     }
   },
@@ -15424,8 +15424,8 @@
         "price_last_updated": "2026-12-18T08:23:14.694Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-24T10:27:43.133Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T08:00:27.398Z"
       }
     }
   },
@@ -16938,8 +16938,8 @@
         "price_last_updated": "2026-12-17T23:26:12.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-22T23:04:51.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T11:47:35.000Z"
       }
     }
   },
@@ -17218,12 +17218,12 @@
         "price_last_updated": "2026-12-30T14:15:06.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-30T15:15:06.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T10:15:01.000Z"
       },
       "B7_PREMIUM": {
-        "price": 200.9,
-        "price_last_updated": "2026-12-30T15:15:06.000Z"
+        "price": 199.9,
+        "price_last_updated": "2027-01-02T10:15:01.000Z"
       }
     }
   },
@@ -17412,12 +17412,12 @@
         "price_last_updated": "2026-12-24T15:13:16.000Z"
       },
       "E10": {
-        "price": 151.9,
-        "price_last_updated": "2026-12-24T15:13:16.000Z"
+        "price": 148.9,
+        "price_last_updated": "2027-01-02T11:08:29.000Z"
       },
       "B7_STANDARD": {
-        "price": 181.9,
-        "price_last_updated": "2026-12-24T15:13:16.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T11:08:29.000Z"
       }
     }
   },
@@ -18226,8 +18226,8 @@
         "price_last_updated": "2026-12-26T09:10:16.000Z"
       },
       "B7_STANDARD": {
-        "price": 173.6,
-        "price_last_updated": "2026-12-26T09:10:16.000Z"
+        "price": 171.6,
+        "price_last_updated": "2027-01-02T09:05:38.000Z"
       },
       "B7_PREMIUM": {
         "price": 183.6,
@@ -18326,8 +18326,8 @@
         "price_last_updated": "2026-12-23T07:28:18.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-24T08:31:43.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T10:24:07.000Z"
       }
     }
   },
@@ -18418,12 +18418,12 @@
         "price_last_updated": "2027-01-01T10:00:03.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-24T11:15:09.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T12:30:04.000Z"
       },
       "B7_PREMIUM": {
-        "price": 200.9,
-        "price_last_updated": "2026-12-24T11:15:09.000Z"
+        "price": 199.9,
+        "price_last_updated": "2027-01-02T12:30:04.000Z"
       }
     }
   },
@@ -19232,20 +19232,20 @@
     "node_id": "1b1e42ead09b5d3d2234ce5ba5c88505a8f4640a5926aef0af78480a48fb3f93",
     "prices": {
       "E5": {
-        "price": 161.9,
-        "price_last_updated": "2026-12-31T23:45:35.087Z"
+        "price": 164.9,
+        "price_last_updated": "2027-01-02T12:23:35.088Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-31T23:45:35.087Z"
+        "price": 140.9,
+        "price_last_updated": "2027-01-02T12:23:35.088Z"
       },
       "B7_STANDARD": {
-        "price": 170.9,
-        "price_last_updated": "2026-12-31T23:45:35.087Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T12:23:35.088Z"
       },
       "B7_PREMIUM": {
-        "price": 188.9,
-        "price_last_updated": "2026-12-31T23:45:35.087Z"
+        "price": 191.9,
+        "price_last_updated": "2027-01-02T12:23:35.088Z"
       }
     }
   },
@@ -19310,20 +19310,20 @@
     "node_id": "1b29817e10e1ff5cd3a77a8668b2937be99c64f7ab69068de2db208fd8861f38",
     "prices": {
       "E5": {
-        "price": 162.7,
-        "price_last_updated": "2026-12-13T00:00:42.000Z"
+        "price": 160.7,
+        "price_last_updated": "2027-01-02T12:29:42.000Z"
       },
       "E10": {
-        "price": 147.7,
-        "price_last_updated": "2026-12-13T00:00:42.000Z"
+        "price": 145.7,
+        "price_last_updated": "2027-01-02T12:29:42.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.7,
-        "price_last_updated": "2026-12-26T00:49:03.000Z"
+        "price": 175.7,
+        "price_last_updated": "2027-01-02T12:29:42.000Z"
       },
       "B7_PREMIUM": {
-        "price": 194.7,
-        "price_last_updated": "2026-12-26T00:49:03.000Z"
+        "price": 190.7,
+        "price_last_updated": "2027-01-02T12:29:42.000Z"
       }
     }
   },
@@ -19444,12 +19444,12 @@
         "price_last_updated": "2026-12-17T11:28:01.000Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-31T05:44:08.000Z"
+        "price": 140.9,
+        "price_last_updated": "2027-01-02T06:57:52.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-31T05:44:08.000Z"
+        "price": 172.9,
+        "price_last_updated": "2027-01-02T06:57:52.000Z"
       }
     }
   },
@@ -19510,12 +19510,12 @@
     "node_id": "1b8b02c0d7b7a8d2f091c7559cd1535977afbc3030a8ae82759442f0a4a15bdf",
     "prices": {
       "E5": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-28T07:14:07.000Z"
+        "price": 148.9,
+        "price_last_updated": "2027-01-02T06:48:35.000Z"
       },
       "E10": {
-        "price": 137.9,
-        "price_last_updated": "2026-12-28T07:14:07.000Z"
+        "price": 136.9,
+        "price_last_updated": "2027-01-02T06:48:35.000Z"
       },
       "B7_STANDARD": {
         "price": 166.9,
@@ -20228,12 +20228,12 @@
         "price_last_updated": "2026-12-24T10:45:04.000Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-26T12:25:03.000Z"
+        "price": 144.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-26T12:25:03.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -20284,8 +20284,8 @@
         "price_last_updated": "2026-12-22T15:55:21.000Z"
       },
       "B7_STANDARD": {
-        "price": 173.9,
-        "price_last_updated": "2026-12-30T14:57:43.000Z"
+        "price": 172.9,
+        "price_last_updated": "2027-01-02T11:50:02.000Z"
       }
     }
   },
@@ -21408,8 +21408,8 @@
         "price_last_updated": "2026-12-24T14:42:03.000Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2026-12-24T14:42:03.000Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T12:00:25.000Z"
       },
       "B7_STANDARD": {
         "price": 182.9,
@@ -21784,12 +21784,12 @@
         "price_last_updated": "2026-12-21T17:00:01.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-21T17:00:01.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T12:30:04.000Z"
       },
       "B7_PREMIUM": {
-        "price": 200.9,
-        "price_last_updated": "2026-12-21T17:00:01.000Z"
+        "price": 199.9,
+        "price_last_updated": "2027-01-02T12:30:04.000Z"
       }
     }
   },
@@ -22210,12 +22210,12 @@
     "node_id": "1f78f150805bf3b16f44a8af8d698c48aef05d31fed6a13f51fdbc5a16e11512",
     "prices": {
       "E10": {
-        "price": 147.9,
-        "price_last_updated": "2026-12-28T13:05:30.000Z"
+        "price": 146.9,
+        "price_last_updated": "2027-01-02T12:35:54.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-21T11:16:00.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T12:35:29.000Z"
       }
     }
   },
@@ -23276,16 +23276,16 @@
     "node_id": "2132123415946418ba03450f1834d69c684a36ca4663d703d6fe7d66db4c573c",
     "prices": {
       "E5": {
-        "price": 156.9,
-        "price_last_updated": "2026-12-13T12:31:41.000Z"
+        "price": 149.9,
+        "price_last_updated": "2027-01-02T15:01:20.000Z"
       },
       "E10": {
-        "price": 142.9,
-        "price_last_updated": "2026-12-13T12:31:41.000Z"
+        "price": 137.9,
+        "price_last_updated": "2027-01-02T15:01:20.000Z"
       },
       "B7_STANDARD": {
-        "price": 169.9,
-        "price_last_updated": "2026-12-13T12:31:41.000Z"
+        "price": 165.9,
+        "price_last_updated": "2027-01-02T15:01:20.000Z"
       }
     }
   },
@@ -23690,8 +23690,8 @@
         "price_last_updated": "2026-12-21T16:11:46.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-21T16:11:46.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T11:49:51.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -23730,8 +23730,8 @@
     "node_id": "21e8f68a420f70f07f2ab879bf5ebd1a3f96e0b6481f9742ce87012e55c51461",
     "prices": {
       "E10": {
-        "price": 147.9,
-        "price_last_updated": "2027-01-01T08:18:17.000Z"
+        "price": 148.9,
+        "price_last_updated": "2027-01-02T06:52:36.000Z"
       },
       "B7_STANDARD": {
         "price": 180.9,
@@ -27502,16 +27502,16 @@
     "node_id": "266eb5c648f030b0132ffabacdb26eaa34c884ac6d7e2392128afa252eae591e",
     "prices": {
       "E5": {
-        "price": 153.6,
-        "price_last_updated": "2026-12-16T09:15:59.000Z"
+        "price": 153.4,
+        "price_last_updated": "2027-01-02T10:30:28.000Z"
       },
       "E10": {
-        "price": 139.6,
-        "price_last_updated": "2026-12-16T09:15:33.000Z"
+        "price": 139.4,
+        "price_last_updated": "2027-01-02T10:30:28.000Z"
       },
       "B7_STANDARD": {
-        "price": 171.6,
-        "price_last_updated": "2026-12-31T10:00:32.000Z"
+        "price": 171.4,
+        "price_last_updated": "2027-01-02T10:30:28.000Z"
       }
     }
   },
@@ -27890,12 +27890,12 @@
     "node_id": "2708f1182385beba03ca38a4213a47ac0c8046482dc8ec371ee13d2fe9d8bd6e",
     "prices": {
       "E5": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-08T09:43:06.000Z"
+        "price": 169.9,
+        "price_last_updated": "2027-01-02T09:52:18.000Z"
       },
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2027-01-01T10:25:03.000Z"
+        "price": 148.9,
+        "price_last_updated": "2027-01-02T09:52:18.000Z"
       },
       "B7_STANDARD": {
         "price": 182.9,
@@ -28086,16 +28086,16 @@
     "node_id": "2746a4c89428e4e2f75d1ace5460fa66d3b01b63c4f9f8e8cd0dbd2560f8d5bb",
     "prices": {
       "E5": {
-        "price": 157.9,
-        "price_last_updated": "2026-12-17T13:00:13.000Z"
+        "price": 159.9,
+        "price_last_updated": "2027-01-02T11:57:21.000Z"
       },
       "E10": {
-        "price": 147.9,
-        "price_last_updated": "2026-12-17T13:00:13.000Z"
+        "price": 149.9,
+        "price_last_updated": "2027-01-02T11:57:21.000Z"
       },
       "B7_STANDARD": {
-        "price": 184.9,
-        "price_last_updated": "2026-12-17T13:00:13.000Z"
+        "price": 186.9,
+        "price_last_updated": "2027-01-02T11:57:21.000Z"
       }
     }
   },
@@ -29164,8 +29164,8 @@
         "price_last_updated": "2026-12-24T05:32:54.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2027-01-01T08:12:05.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T06:52:36.000Z"
       }
     }
   },
@@ -30585,11 +30585,11 @@
       },
       "E10": {
         "price": 149.9,
-        "price_last_updated": "2026-12-21T13:23:06.000Z"
+        "price_last_updated": "2027-01-02T14:39:30.000Z"
       },
       "B7_STANDARD": {
         "price": 179.9,
-        "price_last_updated": "2026-12-21T13:23:06.000Z"
+        "price_last_updated": "2027-01-02T14:39:36.000Z"
       }
     }
   },
@@ -31338,8 +31338,8 @@
         "price_last_updated": "2026-12-31T06:54:32.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-31T06:54:32.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T06:51:36.000Z"
       }
     }
   },
@@ -31764,8 +31764,8 @@
         "price_last_updated": "2026-12-22T12:20:09.000Z"
       },
       "B7_STANDARD": {
-        "price": 171.9,
-        "price_last_updated": "2026-12-22T12:20:09.000Z"
+        "price": 170.9,
+        "price_last_updated": "2027-01-02T15:25:15.000Z"
       }
     }
   },
@@ -32870,16 +32870,16 @@
         "price_last_updated": "2026-12-17T16:09:10.000Z"
       },
       "E10": {
-        "price": 142.9,
-        "price_last_updated": "2026-12-21T16:12:39.000Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T12:09:52.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-22T15:51:16.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T12:09:52.000Z"
       },
       "B7_PREMIUM": {
-        "price": 185.9,
-        "price_last_updated": "2026-12-22T15:51:16.000Z"
+        "price": 184.9,
+        "price_last_updated": "2027-01-02T12:25:53.000Z"
       }
     }
   },
@@ -34284,8 +34284,8 @@
         "price_last_updated": "2026-12-24T07:48:24.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-24T07:48:24.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T06:51:36.000Z"
       }
     }
   },
@@ -34674,8 +34674,8 @@
         "price_last_updated": "2026-12-19T10:18:25.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-28T13:37:11.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T12:01:33.000Z"
       },
       "B7_PREMIUM": {
         "price": 193.9,
@@ -35526,8 +35526,8 @@
         "price_last_updated": "2026-12-24T00:00:02.000Z"
       },
       "B7_STANDARD": {
-        "price": 183.9,
-        "price_last_updated": "2026-12-29T23:57:06.000Z"
+        "price": 182.9,
+        "price_last_updated": "2027-01-02T08:40:52.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -36694,8 +36694,8 @@
         "price_last_updated": "2026-12-23T18:34:39.000Z"
       },
       "B7_STANDARD": {
-        "price": 167.9,
-        "price_last_updated": "2026-12-23T18:34:39.000Z"
+        "price": 166.9,
+        "price_last_updated": "2027-01-02T14:58:07.000Z"
       }
     }
   },
@@ -36896,8 +36896,8 @@
         "price_last_updated": "2026-12-19T09:34:04.000Z"
       },
       "B7_STANDARD": {
-        "price": 180.9,
-        "price_last_updated": "2026-12-23T09:33:05.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T09:31:42.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -37982,8 +37982,8 @@
         "price_last_updated": "2026-12-17T12:38:54.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-21T16:12:44.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T11:54:53.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -38162,8 +38162,8 @@
         "price_last_updated": "2026-12-23T09:27:01.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-23T09:27:01.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T09:19:10.000Z"
       }
     }
   },
@@ -39242,12 +39242,12 @@
         "price_last_updated": "2026-12-17T09:00:07.000Z"
       },
       "B7_STANDARD": {
-        "price": 183.9,
-        "price_last_updated": "2026-12-29T12:45:08.000Z"
+        "price": 182.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "B7_PREMIUM": {
-        "price": 204.9,
-        "price_last_updated": "2026-12-29T12:45:08.000Z"
+        "price": 203.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       }
     }
   },
@@ -39404,12 +39404,12 @@
         "price_last_updated": "2026-12-28T06:57:13.459Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2026-12-28T06:57:13.459Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T15:33:52.346Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-29T11:45:12.546Z"
+        "price": 172.9,
+        "price_last_updated": "2027-01-02T15:33:52.346Z"
       },
       "B7_PREMIUM": {
         "price": 196.9,
@@ -39834,8 +39834,8 @@
         "price_last_updated": "2026-12-13T22:40:26.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-29T22:41:35.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T12:29:13.000Z"
       }
     }
   },
@@ -40656,8 +40656,8 @@
         "price_last_updated": "2026-12-09T15:01:48.000Z"
       },
       "E10": {
-        "price": 147.9,
-        "price_last_updated": "2026-12-21T16:11:41.000Z"
+        "price": 146.9,
+        "price_last_updated": "2027-01-02T11:50:45.000Z"
       },
       "B7_STANDARD": {
         "price": 179.9,
@@ -41662,8 +41662,8 @@
         "price_last_updated": "2026-12-17T12:34:08.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-31T12:47:04.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T11:50:02.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -42294,16 +42294,16 @@
         "price_last_updated": "2026-12-21T12:57:03.000Z"
       },
       "E10": {
-        "price": 146.9,
-        "price_last_updated": "2026-12-22T14:20:04.000Z"
+        "price": 145.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-31T12:13:16.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       },
       "B7_PREMIUM": {
-        "price": 204.9,
-        "price_last_updated": "2026-12-21T12:57:03.000Z"
+        "price": 199.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       }
     }
   },
@@ -42832,12 +42832,12 @@
         "price_last_updated": "2026-12-18T08:23:14.680Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2026-12-28T06:57:13.421Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T15:34:25.037Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-28T06:57:13.421Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T15:34:25.037Z"
       },
       "B7_PREMIUM": {
         "price": 188.9,
@@ -43290,12 +43290,12 @@
         "price_last_updated": "2026-12-30T07:56:29.627Z"
       },
       "E10": {
-        "price": 145.9,
-        "price_last_updated": "2026-12-30T07:56:29.627Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T15:33:14.164Z"
       },
       "B7_STANDARD": {
-        "price": 180.9,
-        "price_last_updated": "2026-12-30T07:56:29.627Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T15:33:14.164Z"
       },
       "B7_PREMIUM": {
         "price": 200.9,
@@ -43882,8 +43882,8 @@
         "price_last_updated": "2026-12-17T09:49:06.000Z"
       },
       "E10": {
-        "price": 135.9,
-        "price_last_updated": "2026-12-24T10:28:29.000Z"
+        "price": 134.9,
+        "price_last_updated": "2027-01-02T15:24:44.000Z"
       },
       "B7_STANDARD": {
         "price": 166.9,
@@ -44718,12 +44718,12 @@
         "price_last_updated": "2026-12-16T09:48:03.000Z"
       },
       "E10": {
-        "price": 147.9,
-        "price_last_updated": "2026-12-17T09:41:06.000Z"
+        "price": 146.9,
+        "price_last_updated": "2027-01-02T12:05:13.000Z"
       },
       "B7_STANDARD": {
-        "price": 183.9,
-        "price_last_updated": "2026-12-23T13:17:03.000Z"
+        "price": 181.9,
+        "price_last_updated": "2027-01-02T12:05:13.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -45172,20 +45172,20 @@
     "node_id": "3ed0ad2a6096873cf842e1a08a03c89bd0e8042c9651bad667b627ead7e6b3ff",
     "prices": {
       "E5": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-30T08:45:02.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "E10": {
-        "price": 153.9,
-        "price_last_updated": "2026-12-30T08:45:02.000Z"
+        "price": 152.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "B7_STANDARD": {
-        "price": 184.9,
-        "price_last_updated": "2027-01-01T08:15:01.000Z"
+        "price": 183.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "B7_PREMIUM": {
-        "price": 205.9,
-        "price_last_updated": "2027-01-01T08:15:01.000Z"
+        "price": 204.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       }
     }
   },
@@ -46162,12 +46162,12 @@
         "price_last_updated": "2026-12-30T12:00:28.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-30T12:00:55.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T12:05:45.000Z"
       },
       "B7_PREMIUM": {
-        "price": 196.9,
-        "price_last_updated": "2026-12-30T12:00:50.000Z"
+        "price": 195.9,
+        "price_last_updated": "2027-01-02T12:05:50.000Z"
       }
     }
   },
@@ -47138,12 +47138,12 @@
         "price_last_updated": "2026-12-24T09:39:07.000Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2027-01-01T09:32:35.000Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       },
       "B7_STANDARD": {
-        "price": 183.9,
-        "price_last_updated": "2027-01-01T09:32:35.000Z"
+        "price": 182.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -47664,8 +47664,8 @@
     "node_id": "423e1c483237251518cf75ef9b43d989710b06096a2fcef3e2ab915fe92a0c0a",
     "prices": {
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-30T23:12:35.111Z"
+        "price": 146.9,
+        "price_last_updated": "2027-01-02T15:36:35.009Z"
       },
       "B7_STANDARD": {
         "price": 173.9,
@@ -48252,12 +48252,12 @@
     "node_id": "42f4cb6bc82a49ae26a7a4771b5e76c7bd86b3cb80596fe382ec4e22cce22300",
     "prices": {
       "E5": {
-        "price": 170.9,
-        "price_last_updated": "2026-12-30T09:45:02.000Z"
+        "price": 169.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-30T09:45:02.000Z"
+        "price": 148.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "B7_STANDARD": {
         "price": 182.9,
@@ -48352,12 +48352,12 @@
         "price_last_updated": "2026-12-31T22:51:34.866Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-31T22:51:34.866Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T12:13:05.039Z"
       },
       "B7_PREMIUM": {
-        "price": 193.9,
-        "price_last_updated": "2026-12-31T22:51:34.866Z"
+        "price": 192.9,
+        "price_last_updated": "2027-01-02T12:13:05.039Z"
       }
     }
   },
@@ -48606,8 +48606,8 @@
         "price_last_updated": "2026-12-19T09:34:04.000Z"
       },
       "E10": {
-        "price": 148.9,
-        "price_last_updated": "2026-12-23T17:19:03.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       },
       "B7_STANDARD": {
         "price": 181.9,
@@ -48742,20 +48742,20 @@
     "node_id": "4389f9d6003cfc9bf555e2d5826f6ae0496e95ebad9955e530b98e9edabfba04",
     "prices": {
       "E5": {
-        "price": 169.9,
-        "price_last_updated": "2026-12-14T10:16:07.466Z"
+        "price": 167.9,
+        "price_last_updated": "2027-01-02T07:53:22.745Z"
       },
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-14T10:16:07.466Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T07:53:22.745Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-16T09:13:13.724Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T07:53:22.745Z"
       },
       "B7_PREMIUM": {
-        "price": 203.9,
-        "price_last_updated": "2026-12-30T08:11:32.520Z"
+        "price": 201.9,
+        "price_last_updated": "2027-01-02T07:53:22.745Z"
       }
     }
   },
@@ -48908,8 +48908,8 @@
         "price_last_updated": "2026-12-31T09:42:36.000Z"
       },
       "E10": {
-        "price": 142.9,
-        "price_last_updated": "2026-12-31T09:42:36.000Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T09:34:15.000Z"
       },
       "B7_STANDARD": {
         "price": 174.9,
@@ -49554,12 +49554,12 @@
         "price_last_updated": "2026-12-18T15:34:44.000Z"
       },
       "B7_STANDARD": {
-        "price": 181.9,
-        "price_last_updated": "2026-12-18T15:34:44.000Z"
+        "price": 180.9,
+        "price_last_updated": "2027-01-02T10:48:44.000Z"
       },
       "B7_PREMIUM": {
-        "price": 211.9,
-        "price_last_updated": "2026-12-18T15:34:44.000Z"
+        "price": 210.9,
+        "price_last_updated": "2027-01-02T10:48:44.000Z"
       }
     }
   },
@@ -49814,20 +49814,20 @@
     "node_id": "44f5f18c090b00fcec1727ce86a203f3d0a8adc8d523946b687778ab4d53b29b",
     "prices": {
       "E5": {
-        "price": 155.9,
-        "price_last_updated": "2026-12-23T13:15:24.000Z"
+        "price": 153.9,
+        "price_last_updated": "2027-01-02T13:19:20.000Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-23T13:15:24.000Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T13:19:20.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-23T13:15:24.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T13:19:20.000Z"
       },
       "B7_PREMIUM": {
-        "price": 190.9,
-        "price_last_updated": "2026-12-23T13:15:24.000Z"
+        "price": 186.9,
+        "price_last_updated": "2027-01-02T13:19:20.000Z"
       }
     }
   },
@@ -50908,8 +50908,8 @@
     "node_id": "46329b782106228b81e339a680c26515a4c0d12945014efa6a4e324867b2d3eb",
     "prices": {
       "E10": {
-        "price": 145.9,
-        "price_last_updated": "2026-12-30T13:21:54.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T09:34:06.000Z"
       },
       "B7_STANDARD": {
         "price": 180.9,
@@ -51202,8 +51202,8 @@
         "price_last_updated": "2026-12-20T11:28:27.000Z"
       },
       "B7_STANDARD": {
-        "price": 169.9,
-        "price_last_updated": "2026-12-22T06:39:09.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T07:57:37.000Z"
       }
     }
   },
@@ -51654,20 +51654,20 @@
     "node_id": "472f632dd8c35ccc682527b4ca617c868d690b9cf57ef8a2875448ad4354adc2",
     "prices": {
       "E5": {
-        "price": 163.9,
-        "price_last_updated": "2026-12-30T10:15:01.000Z"
+        "price": 162.9,
+        "price_last_updated": "2027-01-02T12:30:04.000Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-30T10:15:01.000Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T12:30:04.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-30T10:15:01.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T12:30:04.000Z"
       },
       "B7_PREMIUM": {
-        "price": 197.9,
-        "price_last_updated": "2026-12-30T10:15:01.000Z"
+        "price": 196.9,
+        "price_last_updated": "2027-01-02T12:30:04.000Z"
       }
     }
   },
@@ -52226,8 +52226,8 @@
         "price_last_updated": "2026-12-27T11:00:37.000Z"
       },
       "B7_STANDARD": {
-        "price": 181.9,
-        "price_last_updated": "2026-12-30T11:35:44.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T12:00:34.000Z"
       }
     }
   },
@@ -52678,16 +52678,16 @@
     "node_id": "48672b37584f0f3b14b26b62c932899921ae4c08501861c1ac33c01614ba3124",
     "prices": {
       "E5": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-05T14:00:04.000Z"
+        "price": 169.9,
+        "price_last_updated": "2027-01-02T11:47:28.000Z"
       },
       "E10": {
-        "price": 145.9,
-        "price_last_updated": "2026-12-18T11:09:03.000Z"
+        "price": 143.9,
+        "price_last_updated": "2027-01-02T11:47:28.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-31T20:56:02.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T11:47:28.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -53656,12 +53656,12 @@
         "price_last_updated": "2027-01-02T05:00:06.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2027-01-02T05:00:06.000Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T10:27:50.000Z"
       },
       "B7_PREMIUM": {
-        "price": 192.9,
-        "price_last_updated": "2027-01-02T05:00:06.000Z"
+        "price": 191.9,
+        "price_last_updated": "2027-01-02T10:27:50.000Z"
       },
       "HVO": {
         "price": 186.9,
@@ -54740,16 +54740,16 @@
     "node_id": "4b3a5c4638db088763d71f8426c5fd8f6ac1aec966c2ffd624e66c5d004334c5",
     "prices": {
       "E5": {
-        "price": 157.9,
-        "price_last_updated": "2026-12-30T07:56:29.618Z"
+        "price": 156.9,
+        "price_last_updated": "2027-01-02T08:00:27.393Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2026-12-30T07:56:29.618Z"
+        "price": 143.9,
+        "price_last_updated": "2027-01-02T08:00:27.393Z"
       },
       "B7_STANDARD": {
-        "price": 181.9,
-        "price_last_updated": "2026-12-30T07:56:29.618Z"
+        "price": 180.9,
+        "price_last_updated": "2027-01-02T08:00:27.393Z"
       }
     }
   },
@@ -54862,8 +54862,8 @@
         "price_last_updated": "2026-12-23T14:42:16.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-23T14:42:16.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T12:05:19.000Z"
       }
     }
   },
@@ -54880,12 +54880,12 @@
         "price_last_updated": "2026-12-26T10:43:47.831Z"
       },
       "B7_STANDARD": {
-        "price": 173.9,
-        "price_last_updated": "2026-12-26T10:43:47.831Z"
+        "price": 171.9,
+        "price_last_updated": "2027-01-02T08:13:13.099Z"
       },
       "B7_PREMIUM": {
-        "price": 192.9,
-        "price_last_updated": "2026-12-30T08:11:32.550Z"
+        "price": 190.9,
+        "price_last_updated": "2027-01-02T08:13:13.099Z"
       },
       "HVO": {
         "price": 149.9,
@@ -55068,8 +55068,8 @@
         "price_last_updated": "2026-12-31T11:48:21.000Z"
       },
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-31T11:48:21.000Z"
+        "price": 150.9,
+        "price_last_updated": "2027-01-02T09:38:04.000Z"
       },
       "B7_STANDARD": {
         "price": 181.9,
@@ -55814,12 +55814,12 @@
     "node_id": "4c949ba2b6b99b4c1900c095cc9c68cbef5c529b9d410d6835217d81d1a2d561",
     "prices": {
       "E5": {
-        "price": 171.9,
-        "price_last_updated": "2026-12-17T11:21:24.000Z"
+        "price": 170.9,
+        "price_last_updated": "2027-01-02T09:14:24.000Z"
       },
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-17T11:21:24.000Z"
+        "price": 148.9,
+        "price_last_updated": "2027-01-02T09:14:24.000Z"
       },
       "B7_STANDARD": {
         "price": 178.9,
@@ -55840,20 +55840,20 @@
     "node_id": "4c96f6d85b2130389bf6b120f4b0ae0c59f6378f371a09a2778193fa3f14c058",
     "prices": {
       "E5": {
-        "price": 169.9,
-        "price_last_updated": "2026-12-14T10:44:39.000Z"
+        "price": 168.9,
+        "price_last_updated": "2027-01-02T11:22:40.000Z"
       },
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-14T11:05:23.000Z"
+        "price": 148.9,
+        "price_last_updated": "2027-01-02T11:22:40.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-23T22:58:35.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T11:22:40.000Z"
       },
       "B7_PREMIUM": {
-        "price": 197.9,
-        "price_last_updated": "2026-12-23T22:58:35.000Z"
+        "price": 194.9,
+        "price_last_updated": "2027-01-02T11:22:40.000Z"
       }
     }
   },
@@ -56688,12 +56688,12 @@
         "price_last_updated": "2026-12-14T10:16:07.458Z"
       },
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-28T06:57:13.413Z"
+        "price": 146.9,
+        "price_last_updated": "2027-01-02T15:29:54.871Z"
       },
       "B7_STANDARD": {
-        "price": 183.9,
-        "price_last_updated": "2026-12-28T06:57:13.413Z"
+        "price": 180.9,
+        "price_last_updated": "2027-01-02T15:29:54.871Z"
       },
       "B7_PREMIUM": {
         "price": 200.9,
@@ -56858,8 +56858,8 @@
         "price_last_updated": "2026-12-21T22:02:58.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-30T14:35:46.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T10:48:59.000Z"
       },
       "B7_PREMIUM": {
         "price": 189.9,
@@ -57352,12 +57352,12 @@
         "price_last_updated": "2026-12-10T12:40:05.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-11T09:51:03.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T11:59:02.000Z"
       },
       "B7_PREMIUM": {
-        "price": 204.9,
-        "price_last_updated": "2026-12-08T14:02:07.000Z"
+        "price": 199.9,
+        "price_last_updated": "2027-01-02T11:59:02.000Z"
       }
     }
   },
@@ -57596,8 +57596,8 @@
         "price_last_updated": "2026-12-30T11:33:38.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.7,
-        "price_last_updated": "2026-12-29T10:11:57.000Z"
+        "price": 175.7,
+        "price_last_updated": "2027-01-02T12:16:26.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -58030,8 +58030,8 @@
         "price_last_updated": "2026-12-27T13:37:51.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-18T12:03:28.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T11:54:35.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -59460,16 +59460,16 @@
         "price_last_updated": "2026-12-26T13:44:03.000Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-30T09:34:06.000Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T11:46:06.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-30T09:34:06.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T11:46:06.000Z"
       },
       "B7_PREMIUM": {
-        "price": 204.9,
-        "price_last_updated": "2026-12-29T12:01:04.000Z"
+        "price": 199.9,
+        "price_last_updated": "2027-01-02T11:46:06.000Z"
       }
     }
   },
@@ -60404,8 +60404,8 @@
         "price_last_updated": "2026-12-19T08:52:53.000Z"
       },
       "B7_STANDARD": {
-        "price": 186.9,
-        "price_last_updated": "2026-12-19T08:52:53.000Z"
+        "price": 182.9,
+        "price_last_updated": "2027-01-02T08:52:22.000Z"
       }
     }
   },
@@ -61042,8 +61042,8 @@
         "price_last_updated": "2026-12-17T12:36:06.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-21T16:15:14.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T11:52:09.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -62216,12 +62216,12 @@
         "price_last_updated": "2026-12-22T08:45:00.000Z"
       },
       "B7_STANDARD": {
-        "price": 182.9,
-        "price_last_updated": "2026-12-22T08:45:00.000Z"
+        "price": 181.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "B7_PREMIUM": {
-        "price": 203.9,
-        "price_last_updated": "2026-12-22T08:45:00.000Z"
+        "price": 202.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       }
     }
   },
@@ -62456,8 +62456,8 @@
         "price_last_updated": "2026-12-22T05:45:13.000Z"
       },
       "B7_STANDARD": {
-        "price": 172.9,
-        "price_last_updated": "2026-12-30T07:02:19.000Z"
+        "price": 171.9,
+        "price_last_updated": "2027-01-02T06:52:36.000Z"
       }
     }
   },
@@ -62770,8 +62770,8 @@
         "price_last_updated": "2026-12-22T10:07:03.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-29T13:47:03.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T11:59:02.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -64424,8 +64424,8 @@
         "price_last_updated": "2026-12-16T13:58:05.000Z"
       },
       "B7_STANDARD": {
-        "price": 182.9,
-        "price_last_updated": "2026-12-23T14:02:04.000Z"
+        "price": 181.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -65668,8 +65668,8 @@
         "price_last_updated": "2026-12-16T14:16:03.000Z"
       },
       "E10": {
-        "price": 147.9,
-        "price_last_updated": "2026-12-31T11:51:03.000Z"
+        "price": 146.9,
+        "price_last_updated": "2027-01-02T11:56:02.000Z"
       },
       "B7_STANDARD": {
         "price": 180.9,
@@ -65990,8 +65990,8 @@
         "price_last_updated": "2026-12-22T12:12:32.000Z"
       },
       "B7_STANDARD": {
-        "price": 172.9,
-        "price_last_updated": "2026-12-31T10:32:52.000Z"
+        "price": 171.9,
+        "price_last_updated": "2027-01-02T15:18:42.000Z"
       }
     }
   },
@@ -66180,8 +66180,8 @@
         "price_last_updated": "2026-12-31T11:39:02.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-31T11:39:02.000Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T11:45:10.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -66320,12 +66320,12 @@
         "price_last_updated": "2026-12-29T08:36:18.000Z"
       },
       "E10": {
-        "price": 145.9,
-        "price_last_updated": "2026-12-29T08:36:18.000Z"
+        "price": 146.9,
+        "price_last_updated": "2027-01-02T15:02:08.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-29T08:36:18.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T15:02:08.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -66964,8 +66964,8 @@
         "price_last_updated": "2026-12-26T10:43:47.863Z"
       },
       "B7_STANDARD": {
-        "price": 169.9,
-        "price_last_updated": "2026-12-26T10:43:47.863Z"
+        "price": 168.9,
+        "price_last_updated": "2027-01-02T08:13:28.835Z"
       }
     }
   },
@@ -67062,8 +67062,8 @@
     "node_id": "5ce032b340f0de6a5a1db1a9df70c95827197ea39efec280e32c610acdc473e3",
     "prices": {
       "E10": {
-        "price": 148.7,
-        "price_last_updated": "2027-01-01T13:07:40.000Z"
+        "price": 147.7,
+        "price_last_updated": "2027-01-02T10:56:58.000Z"
       },
       "B7_STANDARD": {
         "price": 181.7,
@@ -67440,16 +67440,16 @@
     "node_id": "5d383479efa32e0d9b88cc5262d0fdbbc4c81ccac251dfa4352bd645bfed7c9d",
     "prices": {
       "E5": {
-        "price": 162.9,
-        "price_last_updated": "2026-12-29T10:14:04.000Z"
+        "price": 159.9,
+        "price_last_updated": "2027-01-02T12:41:24.000Z"
       },
       "E10": {
         "price": 142.9,
         "price_last_updated": "2026-12-29T10:14:04.000Z"
       },
       "B7_STANDARD": {
-        "price": 172.9,
-        "price_last_updated": "2026-12-30T11:14:54.000Z"
+        "price": 169.9,
+        "price_last_updated": "2027-01-02T12:41:24.000Z"
       }
     }
   },
@@ -69854,12 +69854,12 @@
     "node_id": "604db8d0282e24552ec7b1b5cfb648ee77b4ba70db857275c4a865f32b4b9e3f",
     "prices": {
       "E10": {
-        "price": 151.9,
-        "price_last_updated": "2026-12-24T15:17:16.000Z"
+        "price": 143.9,
+        "price_last_updated": "2027-01-02T11:08:00.000Z"
       },
       "B7_STANDARD": {
-        "price": 182.9,
-        "price_last_updated": "2026-12-24T15:17:16.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T11:08:00.000Z"
       }
     }
   },
@@ -70432,8 +70432,8 @@
         "price_last_updated": "2026-12-19T19:11:43.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-19T19:11:43.000Z"
+        "price": 172.9,
+        "price_last_updated": "2027-01-02T09:09:46.000Z"
       }
     }
   },
@@ -71162,12 +71162,12 @@
         "price_last_updated": "2026-12-17T09:24:03.278Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-26T10:43:47.791Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T07:53:22.738Z"
       },
       "B7_PREMIUM": {
-        "price": 200.9,
-        "price_last_updated": "2026-12-30T08:11:32.506Z"
+        "price": 201.9,
+        "price_last_updated": "2027-01-02T07:53:22.738Z"
       }
     }
   },
@@ -72188,8 +72188,8 @@
         "price_last_updated": "2026-12-26T12:05:18.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-30T15:28:54.000Z"
+        "price": 172.9,
+        "price_last_updated": "2027-01-02T12:05:45.000Z"
       }
     }
   },
@@ -72202,20 +72202,20 @@
     "node_id": "63bc44061834fe18e5fed2a1412824e9176325ade9f3bb7b7243d4d548a58c0a",
     "prices": {
       "E5": {
-        "price": 161.7,
-        "price_last_updated": "2026-12-31T11:01:36.000Z"
+        "price": 160.7,
+        "price_last_updated": "2027-01-02T11:28:49.000Z"
       },
       "E10": {
-        "price": 141.7,
-        "price_last_updated": "2026-12-31T11:01:36.000Z"
+        "price": 140.7,
+        "price_last_updated": "2027-01-02T11:28:49.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.7,
-        "price_last_updated": "2026-12-31T11:01:36.000Z"
+        "price": 172.7,
+        "price_last_updated": "2027-01-02T11:28:49.000Z"
       },
       "B7_PREMIUM": {
-        "price": 194.7,
-        "price_last_updated": "2026-12-31T11:01:36.000Z"
+        "price": 192.7,
+        "price_last_updated": "2027-01-02T11:28:49.000Z"
       }
     }
   },
@@ -73862,12 +73862,12 @@
         "price_last_updated": "2026-12-24T10:30:32.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-29T09:50:22.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T09:05:54.000Z"
       },
       "B7_PREMIUM": {
-        "price": 194.9,
-        "price_last_updated": "2026-12-29T09:50:22.000Z"
+        "price": 193.9,
+        "price_last_updated": "2027-01-02T09:05:23.000Z"
       }
     }
   },
@@ -74342,20 +74342,20 @@
     "node_id": "66bb7d37f5d259ee09e842cf71bc65c1d58e173ff1fd0219daa3dee7b35f2756",
     "prices": {
       "E5": {
-        "price": 162.9,
-        "price_last_updated": "2026-12-30T12:31:17.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T11:54:54.000Z"
       },
       "E10": {
-        "price": 142.9,
-        "price_last_updated": "2026-12-30T12:31:17.000Z"
+        "price": 144.9,
+        "price_last_updated": "2027-01-02T11:54:54.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-30T12:30:09.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T11:54:54.000Z"
       },
       "B7_PREMIUM": {
-        "price": 195.9,
-        "price_last_updated": "2026-12-30T12:30:09.000Z"
+        "price": 204.9,
+        "price_last_updated": "2027-01-02T11:54:54.000Z"
       }
     }
   },
@@ -74626,16 +74626,16 @@
         "price_last_updated": "2026-12-12T09:34:03.000Z"
       },
       "E10": {
-        "price": 151.9,
-        "price_last_updated": "2026-12-13T16:13:03.000Z"
+        "price": 150.9,
+        "price_last_updated": "2027-01-02T11:54:09.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-23T09:54:06.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T11:54:09.000Z"
       },
       "B7_PREMIUM": {
-        "price": 199.9,
-        "price_last_updated": "2026-12-12T09:34:03.000Z"
+        "price": 194.9,
+        "price_last_updated": "2027-01-02T11:54:09.000Z"
       }
     }
   },
@@ -75052,12 +75052,12 @@
         "price_last_updated": "2026-12-06T12:47:11.000Z"
       },
       "E10": {
-        "price": 141.7,
-        "price_last_updated": "2026-12-23T13:06:43.000Z"
+        "price": 139.9,
+        "price_last_updated": "2027-01-02T08:47:04.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.7,
-        "price_last_updated": "2026-12-30T09:11:26.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T08:47:04.000Z"
       }
     }
   },
@@ -76108,8 +76108,8 @@
         "price_last_updated": "2026-12-21T08:33:18.933Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-21T08:33:18.933Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T11:26:36.101Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -76370,16 +76370,16 @@
         "price_last_updated": "2026-12-25T09:32:04.000Z"
       },
       "E10": {
-        "price": 142.9,
-        "price_last_updated": "2026-12-28T09:32:04.000Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T11:48:49.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-29T09:33:06.000Z"
+        "price": 170.9,
+        "price_last_updated": "2027-01-02T11:48:49.000Z"
       },
       "B7_PREMIUM": {
-        "price": 204.9,
-        "price_last_updated": "2026-12-25T09:32:04.000Z"
+        "price": 199.9,
+        "price_last_updated": "2027-01-02T11:48:49.000Z"
       }
     }
   },
@@ -76854,8 +76854,8 @@
         "price_last_updated": "2026-12-17T15:32:18.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-31T09:01:04.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T14:44:53.000Z"
       }
     }
   },
@@ -77864,8 +77864,8 @@
         "price_last_updated": "2026-12-24T05:34:36.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-31T06:13:49.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T07:03:03.000Z"
       }
     }
   },
@@ -79138,12 +79138,12 @@
     "node_id": "6d340e7ec0f5ca38ecd10dbab284fda46c4deaa267bbfa946bf14383ad7457a1",
     "prices": {
       "E5": {
-        "price": 163.9,
-        "price_last_updated": "2026-12-31T23:03:34.961Z"
+        "price": 165.9,
+        "price_last_updated": "2027-01-02T13:26:04.985Z"
       },
       "E10": {
-        "price": 145.9,
-        "price_last_updated": "2026-12-31T23:03:34.961Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T13:26:04.985Z"
       },
       "B7_STANDARD": {
         "price": 172.9,
@@ -79808,12 +79808,12 @@
         "price_last_updated": "2026-12-17T16:11:38.000Z"
       },
       "E10": {
-        "price": 141.9,
-        "price_last_updated": "2026-12-30T15:28:37.000Z"
+        "price": 140.9,
+        "price_last_updated": "2027-01-02T12:06:23.000Z"
       },
       "B7_STANDARD": {
-        "price": 173.9,
-        "price_last_updated": "2026-12-30T15:28:37.000Z"
+        "price": 172.9,
+        "price_last_updated": "2027-01-02T12:06:23.000Z"
       }
     }
   },
@@ -81700,20 +81700,20 @@
     "node_id": "7019f77785347b10b26bc7986ca4120ec1e1776e313dc982b86eaaddc31d8e04",
     "prices": {
       "E5": {
-        "price": 169.9,
-        "price_last_updated": "2027-01-01T21:02:13.000Z"
+        "price": 167.9,
+        "price_last_updated": "2027-01-02T07:02:10.000Z"
       },
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2027-01-01T21:02:43.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T07:02:30.000Z"
       },
       "B7_STANDARD": {
-        "price": 181.9,
-        "price_last_updated": "2027-01-01T21:02:13.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T07:02:10.000Z"
       },
       "B7_PREMIUM": {
-        "price": 199.9,
-        "price_last_updated": "2027-01-01T21:02:13.000Z"
+        "price": 197.9,
+        "price_last_updated": "2027-01-02T07:02:30.000Z"
       }
     }
   },
@@ -82546,12 +82546,12 @@
         "price_last_updated": "2026-11-25T11:43:36.000Z"
       },
       "E10": {
-        "price": 159.9,
-        "price_last_updated": "2026-12-02T13:12:14.000Z"
+        "price": 155.9,
+        "price_last_updated": "2027-01-02T13:44:34.000Z"
       },
       "B7_STANDARD": {
-        "price": 189.9,
-        "price_last_updated": "2026-12-02T13:50:32.000Z"
+        "price": 185.9,
+        "price_last_updated": "2027-01-02T13:44:34.000Z"
       }
     }
   },
@@ -83368,8 +83368,8 @@
         "price_last_updated": "2026-12-21T16:16:19.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-21T16:16:19.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T11:50:12.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -84294,12 +84294,12 @@
         "price_last_updated": "2026-12-18T08:23:14.768Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-31T09:49:53.169Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T07:53:22.752Z"
       },
       "B7_PREMIUM": {
-        "price": 193.9,
-        "price_last_updated": "2026-12-31T09:49:53.169Z"
+        "price": 192.9,
+        "price_last_updated": "2027-01-02T07:53:22.752Z"
       }
     }
   },
@@ -85496,12 +85496,12 @@
         "price_last_updated": "2026-12-13T14:47:19.000Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2026-12-21T08:25:04.000Z"
+        "price": 143.9,
+        "price_last_updated": "2027-01-02T12:51:56.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-28T18:21:32.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T12:51:56.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -85548,8 +85548,8 @@
         "price_last_updated": "2026-12-21T16:12:11.000Z"
       },
       "B7_STANDARD": {
-        "price": 173.9,
-        "price_last_updated": "2026-12-29T15:21:55.000Z"
+        "price": 172.9,
+        "price_last_updated": "2027-01-02T11:50:58.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -86924,8 +86924,8 @@
         "price_last_updated": "2026-12-09T15:02:30.000Z"
       },
       "E10": {
-        "price": 146.9,
-        "price_last_updated": "2026-12-24T22:03:59.000Z"
+        "price": 145.9,
+        "price_last_updated": "2027-01-02T12:49:04.000Z"
       },
       "B7_STANDARD": {
         "price": 177.9,
@@ -87550,8 +87550,8 @@
         "price_last_updated": "2026-12-31T10:09:59.000Z"
       },
       "E10": {
-        "price": 149,
-        "price_last_updated": "2026-12-31T10:09:59.000Z"
+        "price": 149.9,
+        "price_last_updated": "2027-01-02T09:45:48.000Z"
       },
       "B7_STANDARD": {
         "price": 179.9,
@@ -89274,8 +89274,8 @@
         "price_last_updated": "2026-12-17T16:15:18.000Z"
       },
       "E10": {
-        "price": 147.9,
-        "price_last_updated": "2026-12-29T15:40:30.000Z"
+        "price": 146.9,
+        "price_last_updated": "2027-01-02T12:08:29.000Z"
       },
       "B7_STANDARD": {
         "price": 176.9,
@@ -89472,8 +89472,8 @@
         "price_last_updated": "2026-12-17T16:09:18.000Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2026-12-17T15:28:16.000Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T12:06:08.000Z"
       },
       "B7_STANDARD": {
         "price": 179.9,
@@ -89962,8 +89962,8 @@
         "price_last_updated": "2026-12-24T11:39:36.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-29T15:22:38.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T11:55:41.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -90972,12 +90972,12 @@
         "price_last_updated": "2026-12-16T13:03:04.000Z"
       },
       "B7_STANDARD": {
-        "price": 182.9,
-        "price_last_updated": "2026-12-16T13:03:04.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T12:00:25.000Z"
       },
       "B7_PREMIUM": {
-        "price": 209.9,
-        "price_last_updated": "2026-12-14T15:41:04.000Z"
+        "price": 204.9,
+        "price_last_updated": "2027-01-02T12:00:25.000Z"
       }
     }
   },
@@ -94146,12 +94146,12 @@
         "price_last_updated": "2026-12-21T11:37:03.000Z"
       },
       "B7_STANDARD": {
-        "price": 184.9,
-        "price_last_updated": "2026-12-24T09:34:03.000Z"
+        "price": 183.9,
+        "price_last_updated": "2027-01-02T09:38:04.000Z"
       },
       "B7_PREMIUM": {
-        "price": 209.9,
-        "price_last_updated": "2026-12-11T09:35:03.000Z"
+        "price": 204.9,
+        "price_last_updated": "2027-01-02T09:38:04.000Z"
       }
     }
   },
@@ -96332,12 +96332,12 @@
         "price_last_updated": "2026-12-12T08:17:53.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-30T11:56:37.000Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T10:27:50.000Z"
       },
       "B7_PREMIUM": {
-        "price": 192.9,
-        "price_last_updated": "2026-12-30T11:56:37.000Z"
+        "price": 191.9,
+        "price_last_updated": "2027-01-02T10:27:50.000Z"
       },
       "HVO": {
         "price": 186.9,
@@ -97234,8 +97234,8 @@
         "price_last_updated": "2026-12-24T09:34:03.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-30T11:15:18.000Z"
+        "price": 180.9,
+        "price_last_updated": "2027-01-02T09:42:02.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -97624,12 +97624,12 @@
         "price_last_updated": "2026-12-21T10:00:22.049Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-28T06:57:13.405Z"
+        "price": 140.9,
+        "price_last_updated": "2027-01-02T15:32:18.194Z"
       },
       "B7_STANDARD": {
-        "price": 173.9,
-        "price_last_updated": "2026-12-31T08:28:59.265Z"
+        "price": 170.9,
+        "price_last_updated": "2027-01-02T15:32:18.194Z"
       },
       "B7_PREMIUM": {
         "price": 183.9,
@@ -97668,8 +97668,8 @@
         "price_last_updated": "2026-12-19T09:48:03.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-25T09:34:03.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T09:34:15.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -98528,12 +98528,12 @@
         "price_last_updated": "2026-12-23T16:15:01.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-23T16:15:01.000Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T12:45:03.000Z"
       },
       "B7_PREMIUM": {
-        "price": 198.9,
-        "price_last_updated": "2026-12-23T16:15:01.000Z"
+        "price": 197.9,
+        "price_last_updated": "2027-01-02T12:45:03.000Z"
       }
     }
   },
@@ -98852,12 +98852,12 @@
         "price_last_updated": "2026-12-09T09:46:31.000Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2026-12-15T08:38:51.000Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T12:17:39.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-21T10:34:04.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T12:17:39.000Z"
       }
     }
   },
@@ -98870,16 +98870,16 @@
     "node_id": "87a9dbb8f17704c4a07fc7fd24f1b760060aed94e1103a1e4076be0fff763d0d",
     "prices": {
       "E5": {
-        "price": 157.9,
-        "price_last_updated": "2026-12-14T12:28:22.000Z"
+        "price": 155.9,
+        "price_last_updated": "2027-01-02T10:00:19.000Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-29T11:21:41.000Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T10:00:19.000Z"
       },
       "B7_STANDARD": {
-        "price": 172.9,
-        "price_last_updated": "2026-12-30T09:38:57.000Z"
+        "price": 170.9,
+        "price_last_updated": "2027-01-02T10:00:19.000Z"
       }
     }
   },
@@ -98996,8 +98996,8 @@
         "price_last_updated": "2026-12-20T07:35:33.000Z"
       },
       "B7_STANDARD": {
-        "price": 168.9,
-        "price_last_updated": "2026-12-20T07:35:33.000Z"
+        "price": 166.9,
+        "price_last_updated": "2027-01-02T06:47:13.000Z"
       }
     }
   },
@@ -99018,8 +99018,8 @@
         "price_last_updated": "2026-12-15T07:54:45.000Z"
       },
       "B10": {
-        "price": 186.9,
-        "price_last_updated": "2026-12-15T07:54:45.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T09:10:42.000Z"
       }
     }
   },
@@ -99672,12 +99672,12 @@
         "price_last_updated": "2027-01-01T09:34:22.000Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2027-01-01T09:34:22.000Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T11:54:09.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-24T11:51:03.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T11:54:09.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -99838,8 +99838,8 @@
         "price_last_updated": "2026-12-19T10:13:50.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-19T10:13:50.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T12:39:58.000Z"
       }
     }
   },
@@ -100876,8 +100876,8 @@
         "price_last_updated": "2026-12-23T14:56:25.000Z"
       },
       "B7_STANDARD": {
-        "price": 173.9,
-        "price_last_updated": "2026-12-30T14:56:35.000Z"
+        "price": 172.9,
+        "price_last_updated": "2027-01-02T11:50:11.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -101056,16 +101056,16 @@
         "price_last_updated": "2026-12-12T14:54:03.000Z"
       },
       "E10": {
-        "price": 151.9,
-        "price_last_updated": "2026-12-31T10:38:26.000Z"
+        "price": 149.9,
+        "price_last_updated": "2027-01-02T12:09:16.000Z"
       },
       "B7_STANDARD": {
-        "price": 185.9,
-        "price_last_updated": "2026-12-14T17:50:03.000Z"
+        "price": 181.9,
+        "price_last_updated": "2027-01-02T12:09:16.000Z"
       },
       "B7_PREMIUM": {
-        "price": 214.9,
-        "price_last_updated": "2026-11-28T09:54:03.000Z"
+        "price": 209.9,
+        "price_last_updated": "2027-01-02T12:09:16.000Z"
       }
     }
   },
@@ -102194,12 +102194,12 @@
         "price_last_updated": "2026-12-21T10:00:22.079Z"
       },
       "E10": {
-        "price": 145.9,
-        "price_last_updated": "2026-12-28T06:57:13.428Z"
+        "price": 143.9,
+        "price_last_updated": "2027-01-02T15:31:42.078Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-28T06:57:13.428Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T15:31:42.078Z"
       },
       "B7_PREMIUM": {
         "price": 205.9,
@@ -102578,8 +102578,8 @@
         "price_last_updated": "2026-12-29T10:26:04.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-30T09:39:33.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -102600,12 +102600,12 @@
         "price_last_updated": "2026-11-30T22:00:28.000Z"
       },
       "E10": {
-        "price": 147.9,
-        "price_last_updated": "2026-12-11T22:06:01.000Z"
+        "price": 145.9,
+        "price_last_updated": "2027-01-02T08:35:51.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-24T21:20:57.000Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T08:35:26.000Z"
       },
       "B7_PREMIUM": {
         "price": 209.9,
@@ -102722,12 +102722,12 @@
         "price_last_updated": "2026-12-22T11:39:48.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-22T11:39:48.000Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T11:04:39.000Z"
       },
       "B7_PREMIUM": {
-        "price": 199.9,
-        "price_last_updated": "2026-12-22T11:39:48.000Z"
+        "price": 198.9,
+        "price_last_updated": "2027-01-02T11:04:39.000Z"
       }
     }
   },
@@ -102828,8 +102828,8 @@
         "price_last_updated": "2026-12-17T10:46:18.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-17T10:46:56.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T13:13:13.000Z"
       }
     }
   },
@@ -103262,8 +103262,8 @@
         "price_last_updated": "2026-12-09T15:28:17.000Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2026-12-24T22:57:53.000Z"
+        "price": 143.9,
+        "price_last_updated": "2027-01-02T06:58:40.000Z"
       },
       "B7_STANDARD": {
         "price": 173.9,
@@ -103504,8 +103504,8 @@
         "price_last_updated": "2026-12-17T16:12:58.000Z"
       },
       "E10": {
-        "price": 139.9,
-        "price_last_updated": "2026-12-18T15:24:22.000Z"
+        "price": 138.9,
+        "price_last_updated": "2027-01-02T12:15:41.000Z"
       },
       "B7_STANDARD": {
         "price": 169.9,
@@ -104568,16 +104568,16 @@
     "node_id": "8f9e5cbf42a2c309074b6faf86d898624d6acdf8616785f8bbf5fc72824d14a9",
     "prices": {
       "E5": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-05T14:14:04.000Z"
+        "price": 169.9,
+        "price_last_updated": "2027-01-02T12:02:25.000Z"
       },
       "E10": {
-        "price": 145.9,
-        "price_last_updated": "2026-12-23T09:44:04.000Z"
+        "price": 143.9,
+        "price_last_updated": "2027-01-02T12:02:25.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-31T14:13:36.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T12:02:25.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -105404,12 +105404,12 @@
     "node_id": "90ac04399393f74196ced235e0d0581ad0f1b4e2a035feb2142fab34409294c9",
     "prices": {
       "E10": {
-        "price": 142.9,
-        "price_last_updated": "2026-12-16T08:59:13.000Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T09:09:21.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-16T08:59:13.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T09:09:21.000Z"
       }
     }
   },
@@ -106206,8 +106206,8 @@
         "price_last_updated": "2027-01-01T10:43:46.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2027-01-01T10:43:46.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T11:19:36.000Z"
       }
     }
   },
@@ -106264,8 +106264,8 @@
         "price_last_updated": "2026-12-22T11:56:39.212Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-31T09:49:53.146Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T08:00:27.403Z"
       }
     }
   },
@@ -107762,7 +107762,7 @@
     }
   },
   {
-    "brand": "Essar",
+    "brand": "Gulf",
     "location": {
       "latitude": 52.399382,
       "longitude": -0.5319892
@@ -107770,12 +107770,12 @@
     "node_id": "946e449d6346d27df22bb5c564f471ec5cfd5d466aa43c15940d934c0ea92c45",
     "prices": {
       "E10": {
-        "price": 166.9,
-        "price_last_updated": "2026-11-27T11:28:36.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T10:17:03.000Z"
       },
       "B7_STANDARD": {
-        "price": 195.9,
-        "price_last_updated": "2026-11-27T11:28:36.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T10:17:03.000Z"
       }
     }
   },
@@ -108736,8 +108736,8 @@
         "price_last_updated": "2026-12-23T06:53:42.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-30T06:49:32.000Z"
+        "price": 170.9,
+        "price_last_updated": "2027-01-02T06:52:36.000Z"
       }
     }
   },
@@ -110338,16 +110338,16 @@
         "price_last_updated": "2026-12-15T09:35:04.000Z"
       },
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-23T12:13:03.000Z"
+        "price": 148.9,
+        "price_last_updated": "2027-01-02T11:54:09.000Z"
       },
       "B7_STANDARD": {
-        "price": 180.9,
-        "price_last_updated": "2026-12-17T09:35:04.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T11:54:09.000Z"
       },
       "B7_PREMIUM": {
-        "price": 209.9,
-        "price_last_updated": "2026-12-10T11:27:03.000Z"
+        "price": 204.9,
+        "price_last_updated": "2027-01-02T11:54:09.000Z"
       }
     }
   },
@@ -110626,8 +110626,8 @@
         "price_last_updated": "2026-12-19T09:33:02.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2027-01-01T09:34:22.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -110696,12 +110696,12 @@
         "price_last_updated": "2026-12-31T09:39:29.000Z"
       },
       "B7_STANDARD": {
-        "price": 180.9,
-        "price_last_updated": "2026-12-29T12:25:05.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       },
       "B7_PREMIUM": {
-        "price": 209.9,
-        "price_last_updated": "2026-12-18T09:38:03.000Z"
+        "price": 204.9,
+        "price_last_updated": "2027-01-02T09:33:26.000Z"
       }
     }
   },
@@ -111756,16 +111756,16 @@
     "node_id": "9991266d86f292fbac0d778f45c7673b8ed045ed420a14af6ab47e4b57a2d7b6",
     "prices": {
       "E5": {
-        "price": 165.9,
-        "price_last_updated": "2027-01-01T09:20:36.000Z"
+        "price": 167.9,
+        "price_last_updated": "2027-01-02T10:09:38.000Z"
       },
       "E10": {
-        "price": 145.9,
-        "price_last_updated": "2027-01-01T09:20:36.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T10:09:38.000Z"
       },
       "B7_STANDARD": {
-        "price": 181.9,
-        "price_last_updated": "2027-01-01T09:20:14.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T10:09:12.000Z"
       }
     }
   },
@@ -112288,8 +112288,8 @@
         "price_last_updated": "2026-12-12T06:48:33.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-31T06:30:32.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T07:36:12.000Z"
       }
     }
   },
@@ -113612,12 +113612,12 @@
         "price_last_updated": "2026-12-12T11:51:03.000Z"
       },
       "E10": {
-        "price": 151.9,
-        "price_last_updated": "2026-12-31T09:41:11.000Z"
+        "price": 149.9,
+        "price_last_updated": "2027-01-02T12:12:45.000Z"
       },
       "B7_STANDARD": {
-        "price": 185.9,
-        "price_last_updated": "2026-12-14T17:56:03.000Z"
+        "price": 181.9,
+        "price_last_updated": "2027-01-02T12:12:45.000Z"
       },
       "B7_PREMIUM": {
         "price": 214.9,
@@ -114810,8 +114810,8 @@
         "price_last_updated": "2026-12-23T11:20:28.000Z"
       },
       "B7_PREMIUM": {
-        "price": 191.9,
-        "price_last_updated": "2026-12-29T10:50:52.000Z"
+        "price": 189.9,
+        "price_last_updated": "2027-01-02T09:55:23.000Z"
       }
     }
   },
@@ -115432,8 +115432,8 @@
         "price_last_updated": "2027-01-01T08:27:22.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-24T07:48:22.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T07:00:58.000Z"
       }
     }
   },
@@ -117222,8 +117222,8 @@
         "price_last_updated": "2026-12-31T09:33:42.000Z"
       },
       "B7_STANDARD": {
-        "price": 182.9,
-        "price_last_updated": "2026-12-30T09:38:03.000Z"
+        "price": 181.9,
+        "price_last_updated": "2027-01-02T13:10:03.000Z"
       },
       "B7_PREMIUM": {
         "price": 209.9,
@@ -117586,8 +117586,8 @@
         "price_last_updated": "2026-12-23T10:40:43.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-29T10:25:31.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T11:30:51.000Z"
       },
       "B7_PREMIUM": {
         "price": 192.9,
@@ -119020,8 +119020,8 @@
         "price_last_updated": "2026-12-29T22:18:17.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.5,
-        "price_last_updated": "2026-12-29T22:18:17.000Z"
+        "price": 173.5,
+        "price_last_updated": "2027-01-02T06:55:26.000Z"
       }
     }
   },
@@ -119288,16 +119288,16 @@
     "node_id": "a3a9ca48c37175b7081a3e28aade12749014f0557ee6625d3e3a571bc2b1622b",
     "prices": {
       "E5": {
-        "price": 153.9,
-        "price_last_updated": "2026-12-24T07:48:36.000Z"
+        "price": 152.9,
+        "price_last_updated": "2027-01-02T07:15:45.000Z"
       },
       "E10": {
-        "price": 141.9,
-        "price_last_updated": "2026-12-24T07:48:36.000Z"
+        "price": 140.9,
+        "price_last_updated": "2027-01-02T07:15:45.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2027-01-01T08:12:05.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T07:15:45.000Z"
       }
     }
   },
@@ -119440,12 +119440,12 @@
         "price_last_updated": "2026-12-19T11:05:28.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2027-01-01T13:05:17.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T12:05:09.000Z"
       },
       "B7_PREMIUM": {
-        "price": 196.9,
-        "price_last_updated": "2027-01-01T13:05:17.000Z"
+        "price": 195.9,
+        "price_last_updated": "2027-01-02T12:05:09.000Z"
       }
     }
   },
@@ -119900,20 +119900,20 @@
     "node_id": "a486db6126c1c3753406b1639dd3cdd83920892b46dbf55232d5657825eafb0e",
     "prices": {
       "E5": {
-        "price": 155.9,
-        "price_last_updated": "2026-12-30T19:15:48.000Z"
+        "price": 156.9,
+        "price_last_updated": "2027-01-02T10:55:43.000Z"
       },
       "E10": {
-        "price": 136.9,
-        "price_last_updated": "2026-12-30T19:15:48.000Z"
+        "price": 137.9,
+        "price_last_updated": "2027-01-02T10:55:43.000Z"
       },
       "B7_STANDARD": {
-        "price": 166.9,
-        "price_last_updated": "2026-12-30T19:15:48.000Z"
+        "price": 167.9,
+        "price_last_updated": "2027-01-02T10:55:43.000Z"
       },
       "B7_PREMIUM": {
-        "price": 185.9,
-        "price_last_updated": "2026-12-30T19:15:48.000Z"
+        "price": 186.9,
+        "price_last_updated": "2027-01-02T10:55:43.000Z"
       }
     }
   },
@@ -120960,16 +120960,16 @@
         "price_last_updated": "2026-12-08T09:39:04.000Z"
       },
       "E10": {
-        "price": 145.9,
-        "price_last_updated": "2026-12-17T09:39:04.000Z"
+        "price": 144.9,
+        "price_last_updated": "2027-01-02T12:04:02.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-30T11:18:08.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T12:04:02.000Z"
       },
       "B7_PREMIUM": {
-        "price": 204.9,
-        "price_last_updated": "2026-12-21T09:38:04.000Z"
+        "price": 199.9,
+        "price_last_updated": "2027-01-02T12:04:02.000Z"
       }
     }
   },
@@ -121936,20 +121936,20 @@
     "node_id": "a7f3c71a16ea681015c9504247dab3e9f8b2074a3b0c1452c60ded7ab6d7ac43",
     "prices": {
       "E5": {
-        "price": 189.9,
-        "price_last_updated": "2026-12-03T13:21:03.000Z"
+        "price": 184.9,
+        "price_last_updated": "2027-01-02T11:58:04.000Z"
       },
       "E10": {
-        "price": 154.9,
-        "price_last_updated": "2026-12-12T09:33:03.000Z"
+        "price": 151.9,
+        "price_last_updated": "2027-01-02T11:58:04.000Z"
       },
       "B7_STANDARD": {
-        "price": 185.9,
-        "price_last_updated": "2026-12-30T09:43:17.000Z"
+        "price": 183.9,
+        "price_last_updated": "2027-01-02T11:58:04.000Z"
       },
       "B7_PREMIUM": {
-        "price": 214.9,
-        "price_last_updated": "2026-11-28T12:18:05.000Z"
+        "price": 209.9,
+        "price_last_updated": "2027-01-02T11:58:04.000Z"
       }
     }
   },
@@ -124504,20 +124504,20 @@
     "node_id": "ab27cfe9e3f9a89acf64c2fd2cc4326eca7bf4c4a7e4480fb0e26a1c23fd0a8a",
     "prices": {
       "E5": {
-        "price": 155.9,
-        "price_last_updated": "2026-12-26T14:10:19.000Z"
+        "price": 154.9,
+        "price_last_updated": "2027-01-02T15:34:24.000Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-26T14:10:19.000Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T15:34:24.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-26T14:10:19.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T15:34:24.000Z"
       },
       "B7_PREMIUM": {
-        "price": 189.9,
-        "price_last_updated": "2026-12-26T14:10:19.000Z"
+        "price": 187.9,
+        "price_last_updated": "2027-01-02T15:34:24.000Z"
       }
     }
   },
@@ -125624,12 +125624,12 @@
         "price_last_updated": "2026-12-23T15:32:45.000Z"
       },
       "B7_STANDARD": {
-        "price": 169.9,
-        "price_last_updated": "2026-12-18T15:24:10.000Z"
+        "price": 165.9,
+        "price_last_updated": "2027-01-02T10:59:57.000Z"
       },
       "B7_PREMIUM": {
-        "price": 184.9,
-        "price_last_updated": "2026-12-18T15:24:10.000Z"
+        "price": 180.9,
+        "price_last_updated": "2027-01-02T10:59:57.000Z"
       }
     }
   },
@@ -125646,12 +125646,12 @@
         "price_last_updated": "2026-12-09T15:04:27.000Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2026-12-16T11:06:13.000Z"
+        "price": 143.9,
+        "price_last_updated": "2027-01-02T11:52:10.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-30T14:56:58.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T11:52:10.000Z"
       },
       "B7_PREMIUM": {
         "price": 195.9,
@@ -126144,8 +126144,8 @@
         "price_last_updated": "2026-12-22T12:13:36.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-23T10:26:37.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T15:36:50.000Z"
       }
     }
   },
@@ -126934,8 +126934,8 @@
         "price_last_updated": "2027-01-01T08:02:47.000Z"
       },
       "B7_STANDARD": {
-        "price": 173.9,
-        "price_last_updated": "2027-01-01T08:02:47.000Z"
+        "price": 172.9,
+        "price_last_updated": "2027-01-02T07:34:06.000Z"
       }
     }
   },
@@ -127232,12 +127232,12 @@
         "price_last_updated": "2026-12-30T12:45:01.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-30T12:45:01.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T12:45:03.000Z"
       },
       "B7_PREMIUM": {
-        "price": 197.9,
-        "price_last_updated": "2026-12-30T12:45:01.000Z"
+        "price": 196.9,
+        "price_last_updated": "2027-01-02T12:45:03.000Z"
       }
     }
   },
@@ -127346,8 +127346,8 @@
         "price_last_updated": "2026-12-22T00:00:49.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-24T23:59:45.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T12:27:30.000Z"
       },
       "B7_PREMIUM": {
         "price": 205.9,
@@ -130198,12 +130198,12 @@
         "price_last_updated": "2026-12-30T19:50:47.000Z"
       },
       "E10": {
-        "price": 139.9,
-        "price_last_updated": "2026-12-16T06:10:14.000Z"
+        "price": 140.9,
+        "price_last_updated": "2027-01-02T10:20:08.000Z"
       },
       "B7_STANDARD": {
-        "price": 169.9,
-        "price_last_updated": "2026-12-30T19:50:47.000Z"
+        "price": 170.9,
+        "price_last_updated": "2027-01-02T10:20:08.000Z"
       },
       "B7_PREMIUM": {
         "price": 189.9,
@@ -130412,12 +130412,12 @@
         "price_last_updated": "2026-12-09T23:45:55.000Z"
       },
       "E10": {
-        "price": 148.9,
-        "price_last_updated": "2026-12-26T23:50:27.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T09:02:49.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-26T23:50:27.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T09:02:49.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -130666,8 +130666,8 @@
     "node_id": "b36746605b1de17ca12fcbfd139987a7e6973280e91856981ea93ebf23afb836",
     "prices": {
       "E10": {
-        "price": 146.9,
-        "price_last_updated": "2026-12-24T16:57:42.000Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T11:18:05.000Z"
       },
       "B7_STANDARD": {
         "price": 184.9,
@@ -130788,12 +130788,12 @@
         "price_last_updated": "2026-12-05T11:23:03.000Z"
       },
       "B7_STANDARD": {
-        "price": 182.9,
-        "price_last_updated": "2026-12-29T12:02:05.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T11:47:28.000Z"
       },
       "B7_PREMIUM": {
-        "price": 209.9,
-        "price_last_updated": "2026-12-29T12:02:05.000Z"
+        "price": 204.9,
+        "price_last_updated": "2027-01-02T11:47:28.000Z"
       }
     }
   },
@@ -131222,8 +131222,8 @@
         "price_last_updated": "2026-12-24T07:48:37.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2027-01-01T08:32:38.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T06:50:35.000Z"
       }
     }
   },
@@ -132392,12 +132392,12 @@
         "price_last_updated": "2026-12-28T06:57:13.436Z"
       },
       "E10": {
-        "price": 139.7,
-        "price_last_updated": "2026-12-28T06:57:13.436Z"
+        "price": 136.7,
+        "price_last_updated": "2027-01-02T15:32:49.112Z"
       },
       "B7_STANDARD": {
-        "price": 172.7,
-        "price_last_updated": "2026-12-26T14:29:36.323Z"
+        "price": 169.7,
+        "price_last_updated": "2027-01-02T15:32:49.112Z"
       },
       "B7_PREMIUM": {
         "price": 196.9,
@@ -132898,20 +132898,20 @@
     "node_id": "b5e3fddd7c798b8e6d405e6e0a377d04661f8fc0b1cd5c0aa865786c7ad046da",
     "prices": {
       "E5": {
-        "price": 142.9,
-        "price_last_updated": "2026-12-30T10:12:50.000Z"
+        "price": 145.9,
+        "price_last_updated": "2027-01-02T11:55:03.000Z"
       },
       "E10": {
-        "price": 134.9,
-        "price_last_updated": "2026-12-30T10:12:50.000Z"
+        "price": 137.9,
+        "price_last_updated": "2027-01-02T11:55:03.000Z"
       },
       "B7_STANDARD": {
-        "price": 164.9,
-        "price_last_updated": "2026-12-22T12:31:49.000Z"
+        "price": 167.9,
+        "price_last_updated": "2027-01-02T11:55:03.000Z"
       },
       "B7_PREMIUM": {
-        "price": 172.9,
-        "price_last_updated": "2026-12-22T12:31:49.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T11:55:03.000Z"
       }
     }
   },
@@ -133638,16 +133638,16 @@
     "node_id": "b6def558dc20e6e0ce5bb0dc51a2a160c27bdfeba1aa09d832771d2cde2f2a0d",
     "prices": {
       "E5": {
-        "price": 171.9,
-        "price_last_updated": "2026-11-30T18:51:41.000Z"
+        "price": 161.9,
+        "price_last_updated": "2027-01-02T08:17:39.000Z"
       },
       "E10": {
-        "price": 146.9,
-        "price_last_updated": "2026-12-24T11:19:12.000Z"
+        "price": 145.9,
+        "price_last_updated": "2027-01-02T08:17:39.000Z"
       },
       "B7_STANDARD": {
-        "price": 181.9,
-        "price_last_updated": "2026-12-16T09:47:31.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T08:17:39.000Z"
       }
     }
   },
@@ -134000,12 +134000,12 @@
     "node_id": "b72cb068d60002c301d0d39b8d9cb7a487f481b5da8dbbe43b60c3f15a0d4214",
     "prices": {
       "E5": {
-        "price": 189.9,
-        "price_last_updated": "2026-11-27T10:06:25.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T11:16:49.000Z"
       },
       "E10": {
-        "price": 156.9,
-        "price_last_updated": "2026-12-24T16:58:42.000Z"
+        "price": 154.9,
+        "price_last_updated": "2027-01-02T11:16:49.000Z"
       },
       "B7_STANDARD": {
         "price": 187.9,
@@ -135970,12 +135970,12 @@
         "price_last_updated": "2026-12-17T09:05:10.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-17T09:05:10.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T08:17:09.000Z"
       },
       "B7_PREMIUM": {
-        "price": 192.9,
-        "price_last_updated": "2026-12-17T09:05:10.000Z"
+        "price": 191.9,
+        "price_last_updated": "2027-01-02T08:17:09.000Z"
       }
     }
   },
@@ -136680,12 +136680,12 @@
         "price_last_updated": "2026-12-05T10:25:04.000Z"
       },
       "E10": {
-        "price": 151.9,
-        "price_last_updated": "2027-01-01T09:34:22.000Z"
+        "price": 150.9,
+        "price_last_updated": "2027-01-02T12:00:25.000Z"
       },
       "B7_STANDARD": {
-        "price": 183.9,
-        "price_last_updated": "2027-01-01T09:34:22.000Z"
+        "price": 180.9,
+        "price_last_updated": "2027-01-02T12:00:25.000Z"
       },
       "B7_PREMIUM": {
         "price": 209.9,
@@ -138932,12 +138932,12 @@
         "price_last_updated": "2026-12-17T10:02:46.000Z"
       },
       "E10": {
-        "price": 138.9,
-        "price_last_updated": "2026-12-22T12:20:09.000Z"
+        "price": 137.9,
+        "price_last_updated": "2027-01-02T15:30:47.000Z"
       },
       "B7_STANDARD": {
-        "price": 171.9,
-        "price_last_updated": "2026-12-23T10:26:37.000Z"
+        "price": 170.9,
+        "price_last_updated": "2027-01-02T15:30:47.000Z"
       }
     }
   },
@@ -139300,12 +139300,12 @@
     "node_id": "be6a9f4563f4a78f7af10881ed01090fa0ca89c109bf9eafbf1d2fd3b6c02149",
     "prices": {
       "E10": {
-        "price": 147.9,
-        "price_last_updated": "2026-12-21T18:00:55.000Z"
+        "price": 144.9,
+        "price_last_updated": "2027-01-02T11:43:42.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-21T18:00:55.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T11:43:42.000Z"
       }
     }
   },
@@ -140330,8 +140330,8 @@
         "price_last_updated": "2026-12-24T05:55:18.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2027-01-01T08:05:53.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T06:47:35.000Z"
       }
     }
   },
@@ -141632,8 +141632,8 @@
         "price_last_updated": "2026-12-17T11:07:46.000Z"
       },
       "B7_STANDARD": {
-        "price": 166.9,
-        "price_last_updated": "2026-12-17T11:07:46.000Z"
+        "price": 164.9,
+        "price_last_updated": "2027-01-02T14:15:13.000Z"
       }
     }
   },
@@ -141912,12 +141912,12 @@
     "node_id": "c1daa891eab0eb3ff0f27f70e04af83db8980ff54fdec10757bffc00b589f994",
     "prices": {
       "E10": {
-        "price": 140.9,
-        "price_last_updated": "2026-12-24T07:49:17.000Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T15:24:37.000Z"
       },
       "B7_STANDARD": {
-        "price": 168.9,
-        "price_last_updated": "2026-12-31T18:03:22.000Z"
+        "price": 169.9,
+        "price_last_updated": "2027-01-02T15:24:37.000Z"
       }
     }
   },
@@ -142216,8 +142216,8 @@
         "price_last_updated": "2026-12-16T09:54:03.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2027-01-01T09:44:02.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T09:38:04.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -142296,16 +142296,16 @@
         "price_last_updated": "2026-12-18T07:27:06.000Z"
       },
       "E10": {
-        "price": 141.7,
-        "price_last_updated": "2026-12-18T07:27:06.000Z"
+        "price": 139.7,
+        "price_last_updated": "2027-01-02T07:21:02.000Z"
       },
       "B7_STANDARD": {
-        "price": 173.7,
-        "price_last_updated": "2026-12-31T08:11:02.000Z"
+        "price": 172.7,
+        "price_last_updated": "2027-01-02T07:21:02.000Z"
       },
       "B7_PREMIUM": {
-        "price": 183.7,
-        "price_last_updated": "2026-12-31T08:11:02.000Z"
+        "price": 182.7,
+        "price_last_updated": "2027-01-02T07:21:02.000Z"
       }
     }
   },
@@ -145332,8 +145332,8 @@
         "price_last_updated": "2026-12-21T16:16:33.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-27T13:38:08.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T11:50:47.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -145918,20 +145918,20 @@
     "node_id": "c76e117ca96370576843ced6023b76a1e8cfac6cac13481ea92a2c0002c70191",
     "prices": {
       "E5": {
-        "price": 157.9,
-        "price_last_updated": "2026-12-10T12:00:46.072Z"
+        "price": 154.9,
+        "price_last_updated": "2027-01-02T08:00:19.408Z"
       },
       "E10": {
-        "price": 139.7,
-        "price_last_updated": "2026-12-27T07:07:19.991Z"
+        "price": 135.7,
+        "price_last_updated": "2027-01-02T08:00:19.408Z"
       },
       "B7_STANDARD": {
-        "price": 176.7,
-        "price_last_updated": "2026-12-27T07:07:19.991Z"
+        "price": 172.7,
+        "price_last_updated": "2027-01-02T08:00:19.408Z"
       },
       "B7_PREMIUM": {
-        "price": 194.9,
-        "price_last_updated": "2026-12-24T09:01:19.150Z"
+        "price": 193.9,
+        "price_last_updated": "2027-01-02T08:00:19.408Z"
       }
     }
   },
@@ -147270,8 +147270,8 @@
     "node_id": "c912c90182ed076133e12dfdb5b95383434a6f2c711d089edab93495fac2ba24",
     "prices": {
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-21T10:39:42.000Z"
+        "price": 139.9,
+        "price_last_updated": "2027-01-02T12:20:50.000Z"
       },
       "B7_STANDARD": {
         "price": 179.9,
@@ -147760,20 +147760,20 @@
     "node_id": "c9affe8514bb70b62c04da6a501bdfd67254136dd13c5180d7192bbc503843fb",
     "prices": {
       "E5": {
-        "price": 172.9,
-        "price_last_updated": "2026-12-17T14:00:04.000Z"
+        "price": 170.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "E10": {
-        "price": 151.9,
-        "price_last_updated": "2026-12-17T14:00:04.000Z"
+        "price": 149.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "B7_STANDARD": {
-        "price": 182.9,
-        "price_last_updated": "2027-01-01T08:45:02.000Z"
+        "price": 181.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "B7_PREMIUM": {
-        "price": 203.9,
-        "price_last_updated": "2027-01-01T08:45:02.000Z"
+        "price": 202.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       }
     }
   },
@@ -147886,12 +147886,12 @@
         "price_last_updated": "2026-12-17T10:02:36.000Z"
       },
       "E10": {
-        "price": 144.9,
-        "price_last_updated": "2026-12-17T10:02:36.000Z"
+        "price": 145.9,
+        "price_last_updated": "2027-01-02T14:37:32.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.9,
-        "price_last_updated": "2026-12-31T21:29:39.000Z"
+        "price": 174.9,
+        "price_last_updated": "2027-01-02T14:37:32.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -148672,8 +148672,8 @@
         "price_last_updated": "2026-12-23T18:59:53.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-28T11:30:35.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T12:00:11.000Z"
       }
     }
   },
@@ -149218,8 +149218,8 @@
     "node_id": "cb8a2c04231b60d8851b155ea7ba2e6c3cb623a388c8604a4178ac03b3bf9658",
     "prices": {
       "B7_PREMIUM": {
-        "price": 161.5,
-        "price_last_updated": "2026-12-08T19:26:32.000Z"
+        "price": 165.5,
+        "price_last_updated": "2027-01-02T14:08:21.000Z"
       }
     }
   },
@@ -149398,12 +149398,12 @@
         "price_last_updated": "2026-12-24T15:15:50.000Z"
       },
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-24T15:15:50.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T11:07:38.000Z"
       },
       "B7_STANDARD": {
-        "price": 181.9,
-        "price_last_updated": "2026-12-24T15:15:50.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T11:07:38.000Z"
       },
       "B7_PREMIUM": {
         "price": 202.9,
@@ -151172,8 +151172,8 @@
         "price_last_updated": "2026-12-31T12:47:31.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-31T12:47:31.000Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T11:50:56.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -151522,12 +151522,12 @@
         "price_last_updated": "2026-12-12T11:23:20.000Z"
       },
       "E10": {
-        "price": 151.9,
-        "price_last_updated": "2026-12-24T13:37:53.000Z"
+        "price": 149.9,
+        "price_last_updated": "2027-01-02T11:17:27.000Z"
       },
       "B7_STANDARD": {
-        "price": 183.9,
-        "price_last_updated": "2026-12-24T16:57:13.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T11:17:27.000Z"
       }
     }
   },
@@ -151614,12 +151614,12 @@
         "price_last_updated": "2026-11-27T10:06:14.000Z"
       },
       "E10": {
-        "price": 146.9,
-        "price_last_updated": "2026-12-24T16:57:28.000Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T11:17:49.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-14T10:08:36.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T11:17:49.000Z"
       }
     }
   },
@@ -151946,12 +151946,12 @@
         "price_last_updated": "2026-12-17T11:14:31.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-21T10:17:48.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T12:03:47.000Z"
       },
       "B7_PREMIUM": {
-        "price": 197.9,
-        "price_last_updated": "2026-12-21T10:17:48.000Z"
+        "price": 195.9,
+        "price_last_updated": "2027-01-02T12:03:47.000Z"
       }
     }
   },
@@ -153048,16 +153048,16 @@
     "node_id": "d081fa49e148cbb439fc099fe43f1f4e0f1f397834b5f668b97960bd5161167b",
     "prices": {
       "E5": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-24T15:19:27.000Z"
+        "price": 169.9,
+        "price_last_updated": "2027-01-02T11:10:17.000Z"
       },
       "E10": {
         "price": 149.9,
         "price_last_updated": "2026-12-24T15:19:27.000Z"
       },
       "B7_STANDARD": {
-        "price": 181.9,
-        "price_last_updated": "2026-12-24T15:19:27.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T11:10:17.000Z"
       }
     }
   },
@@ -155224,8 +155224,8 @@
         "price_last_updated": "2026-12-10T09:33:03.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.7,
-        "price_last_updated": "2026-12-22T09:33:10.000Z"
+        "price": 173.7,
+        "price_last_updated": "2027-01-02T12:51:30.000Z"
       },
       "B7_PREMIUM": {
         "price": 194.9,
@@ -156482,12 +156482,12 @@
         "price_last_updated": "2026-12-31T13:15:02.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-31T13:15:02.000Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T12:30:04.000Z"
       },
       "B7_PREMIUM": {
-        "price": 198.9,
-        "price_last_updated": "2026-12-31T13:15:02.000Z"
+        "price": 197.9,
+        "price_last_updated": "2027-01-02T12:30:04.000Z"
       }
     }
   },
@@ -156788,20 +156788,20 @@
     "node_id": "d5df2631a2cb0542b4246cc5dbfb94cfe565e3c4ee5a1a0d539d4dece35a02e3",
     "prices": {
       "E5": {
-        "price": 162.9,
-        "price_last_updated": "2026-12-11T14:32:32.910Z"
+        "price": 157.9,
+        "price_last_updated": "2027-01-02T12:08:52.180Z"
       },
       "E10": {
-        "price": 139.9,
-        "price_last_updated": "2026-12-20T23:25:25.319Z"
+        "price": 137.9,
+        "price_last_updated": "2027-01-02T12:08:52.180Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-20T23:25:25.319Z"
+        "price": 169.9,
+        "price_last_updated": "2027-01-02T12:08:52.180Z"
       },
       "B7_PREMIUM": {
-        "price": 196.9,
-        "price_last_updated": "2026-12-11T14:32:32.910Z"
+        "price": 186.9,
+        "price_last_updated": "2027-01-02T12:08:52.180Z"
       }
     }
   },
@@ -157006,12 +157006,12 @@
         "price_last_updated": "2026-12-17T12:20:06.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-23T09:06:58.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T09:55:28.000Z"
       },
       "B10": {
-        "price": 186.9,
-        "price_last_updated": "2026-12-23T09:06:58.000Z"
+        "price": 185.9,
+        "price_last_updated": "2027-01-02T09:55:28.000Z"
       }
     }
   },
@@ -157808,16 +157808,16 @@
     "node_id": "d75f8bc40d0de9102ed6b26ffb5a0cecff2fa319fe9de0e749b5bc24e8a99e88",
     "prices": {
       "E10": {
-        "price": 148.9,
-        "price_last_updated": "2026-12-17T16:48:41.000Z"
+        "price": 146.9,
+        "price_last_updated": "2027-01-02T14:58:24.000Z"
       },
       "B7_STANDARD": {
-        "price": 180.9,
-        "price_last_updated": "2026-12-17T16:48:41.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T14:58:24.000Z"
       },
       "B7_PREMIUM": {
-        "price": 189.9,
-        "price_last_updated": "2026-12-10T19:22:38.000Z"
+        "price": 185.9,
+        "price_last_updated": "2027-01-02T14:58:24.000Z"
       }
     }
   },
@@ -158246,12 +158246,12 @@
     "node_id": "d818255942c330fcbb606e71e51498895c972aaed673a583bf82690c9a92f0fa",
     "prices": {
       "E10": {
-        "price": 141.7,
-        "price_last_updated": "2027-01-01T13:05:54.000Z"
+        "price": 140.7,
+        "price_last_updated": "2027-01-02T10:54:11.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.7,
-        "price_last_updated": "2026-12-31T10:36:17.000Z"
+        "price": 174.7,
+        "price_last_updated": "2027-01-02T10:54:11.000Z"
       }
     }
   },
@@ -158798,12 +158798,12 @@
     "node_id": "d8beadcbbd2f158a16ade792bc11d58ced957e251be41af823fc8ea15ca76315",
     "prices": {
       "E10": {
-        "price": 139.9,
-        "price_last_updated": "2026-12-28T10:54:45.000Z"
+        "price": 139.5,
+        "price_last_updated": "2027-01-02T11:26:18.000Z"
       },
       "B7_STANDARD": {
-        "price": 169.9,
-        "price_last_updated": "2026-12-28T10:54:45.000Z"
+        "price": 167.9,
+        "price_last_updated": "2027-01-02T11:26:18.000Z"
       }
     }
   },
@@ -160072,12 +160072,12 @@
         "price_last_updated": "2026-12-18T09:33:03.000Z"
       },
       "E10": {
-        "price": 148.9,
-        "price_last_updated": "2026-12-18T09:33:03.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T12:00:25.000Z"
       },
       "B7_STANDARD": {
-        "price": 181.9,
-        "price_last_updated": "2026-12-29T10:27:03.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T12:00:25.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -160610,12 +160610,12 @@
         "price_last_updated": "2026-12-05T10:25:04.000Z"
       },
       "E10": {
-        "price": 151.9,
-        "price_last_updated": "2027-01-01T09:34:22.000Z"
+        "price": 150.9,
+        "price_last_updated": "2027-01-02T11:59:02.000Z"
       },
       "B7_STANDARD": {
-        "price": 183.9,
-        "price_last_updated": "2027-01-01T09:34:22.000Z"
+        "price": 180.9,
+        "price_last_updated": "2027-01-02T11:59:02.000Z"
       },
       "B7_PREMIUM": {
         "price": 209.9,
@@ -160684,8 +160684,8 @@
         "price_last_updated": "2026-11-20T18:36:10.000Z"
       },
       "E10": {
-        "price": 148.9,
-        "price_last_updated": "2026-12-24T14:48:03.000Z"
+        "price": 146.9,
+        "price_last_updated": "2027-01-02T12:03:06.000Z"
       },
       "B7_STANDARD": {
         "price": 182.9,
@@ -162316,8 +162316,8 @@
         "price_last_updated": "2026-12-21T13:51:30.000Z"
       },
       "B7_STANDARD": {
-        "price": 175.7,
-        "price_last_updated": "2027-01-01T13:11:18.000Z"
+        "price": 173.7,
+        "price_last_updated": "2027-01-02T10:55:20.000Z"
       },
       "B7_PREMIUM": {
         "price": 219.9,
@@ -162360,8 +162360,8 @@
         "price_last_updated": "2026-12-29T06:55:17.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.7,
-        "price_last_updated": "2026-12-29T06:55:17.000Z"
+        "price": 175.7,
+        "price_last_updated": "2027-01-02T09:12:20.000Z"
       }
     }
   },
@@ -162374,20 +162374,20 @@
     "node_id": "dd89632d151215b001d5a312e76a66569e1d3e24a90cde2cf6315640f488ec6d",
     "prices": {
       "E5": {
-        "price": 164.9,
-        "price_last_updated": "2026-12-17T12:39:13.000Z"
+        "price": 163.9,
+        "price_last_updated": "2027-01-02T11:18:03.000Z"
       },
       "E10": {
         "price": 143.9,
         "price_last_updated": "2026-12-19T16:21:35.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-30T13:38:11.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T11:17:59.000Z"
       },
       "B7_PREMIUM": {
-        "price": 196.9,
-        "price_last_updated": "2026-12-17T12:39:06.000Z"
+        "price": 195.9,
+        "price_last_updated": "2027-01-02T11:17:56.000Z"
       }
     }
   },
@@ -162658,12 +162658,12 @@
         "price_last_updated": "2026-11-27T11:50:56.000Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-22T18:43:49.000Z"
+        "price": 145.9,
+        "price_last_updated": "2027-01-02T14:32:29.000Z"
       },
       "B7_STANDARD": {
-        "price": 170.9,
-        "price_last_updated": "2026-12-30T14:32:43.000Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T14:32:29.000Z"
       }
     }
   },
@@ -162846,16 +162846,16 @@
     "node_id": "ddd2b5a13b53bbb96b8d14a15268a9ce21aba43f2e90811173cec0fb58f63f83",
     "prices": {
       "E5": {
-        "price": 160.9,
-        "price_last_updated": "2026-12-22T05:07:29.000Z"
+        "price": 159.9,
+        "price_last_updated": "2027-01-02T06:46:34.000Z"
       },
       "E10": {
-        "price": 148.9,
-        "price_last_updated": "2026-12-22T05:07:29.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T06:46:34.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-30T14:55:41.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T06:46:34.000Z"
       }
     }
   },
@@ -163034,8 +163034,8 @@
         "price_last_updated": "2026-12-14T22:27:25.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.7,
-        "price_last_updated": "2026-12-23T22:18:20.000Z"
+        "price": 175.7,
+        "price_last_updated": "2027-01-02T08:31:25.000Z"
       }
     }
   },
@@ -163192,12 +163192,12 @@
         "price_last_updated": "2026-12-09T14:58:19.000Z"
       },
       "E10": {
-        "price": 143.9,
-        "price_last_updated": "2026-12-18T12:04:27.000Z"
+        "price": 142.9,
+        "price_last_updated": "2027-01-02T11:50:52.000Z"
       },
       "B7_STANDARD": {
-        "price": 173.9,
-        "price_last_updated": "2026-12-29T15:22:49.000Z"
+        "price": 171.9,
+        "price_last_updated": "2027-01-02T11:50:52.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -163660,20 +163660,20 @@
     "node_id": "ded898f1292c4da7f58f52d4881de9ffaa9f948d011307e29f9ec64f68b5a803",
     "prices": {
       "E5": {
-        "price": 162.9,
-        "price_last_updated": "2026-12-31T11:00:30.000Z"
+        "price": 161.9,
+        "price_last_updated": "2027-01-02T12:20:58.000Z"
       },
       "E10": {
-        "price": 142.9,
-        "price_last_updated": "2026-12-31T11:00:30.000Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T12:20:58.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-31T11:00:30.000Z"
+        "price": 170.9,
+        "price_last_updated": "2027-01-02T12:20:58.000Z"
       },
       "B7_PREMIUM": {
-        "price": 194.9,
-        "price_last_updated": "2026-12-31T11:00:30.000Z"
+        "price": 190.9,
+        "price_last_updated": "2027-01-02T12:20:58.000Z"
       }
     }
   },
@@ -163922,8 +163922,8 @@
         "price_last_updated": "2026-12-23T05:24:15.000Z"
       },
       "B7_STANDARD": {
-        "price": 181.9,
-        "price_last_updated": "2026-12-23T05:24:15.000Z"
+        "price": 179.9,
+        "price_last_updated": "2027-01-02T10:53:01.000Z"
       }
     }
   },
@@ -165994,8 +165994,8 @@
         "price_last_updated": "2026-12-28T09:33:04.000Z"
       },
       "B7_STANDARD": {
-        "price": 183.9,
-        "price_last_updated": "2026-12-23T12:08:04.000Z"
+        "price": 181.9,
+        "price_last_updated": "2027-01-02T12:11:10.000Z"
       },
       "B7_PREMIUM": {
         "price": 209.9,
@@ -167228,8 +167228,8 @@
         "price_last_updated": "2026-12-22T06:21:06.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2027-01-01T08:15:11.000Z"
+        "price": 175.9,
+        "price_last_updated": "2027-01-02T06:48:35.000Z"
       }
     }
   },
@@ -169082,12 +169082,12 @@
     "node_id": "e5de9592067e7305147da8483a619ed753c6fda127f3e81c9d890fa9826d41ee",
     "prices": {
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-07T09:12:53.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T09:25:12.000Z"
       },
       "B7_STANDARD": {
-        "price": 180.9,
-        "price_last_updated": "2026-12-14T10:37:49.000Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T09:25:12.000Z"
       }
     }
   },
@@ -169340,8 +169340,8 @@
         "price_last_updated": "2026-12-22T05:39:09.000Z"
       },
       "B7_STANDARD": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-22T05:39:09.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T06:49:35.000Z"
       }
     }
   },
@@ -170120,8 +170120,8 @@
         "price_last_updated": "2026-12-23T14:42:21.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-21T16:21:03.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T11:50:10.000Z"
       },
       "B7_PREMIUM": {
         "price": 195.9,
@@ -170564,12 +170564,12 @@
         "price_last_updated": "2026-12-23T15:35:47.000Z"
       },
       "B7_STANDARD": {
-        "price": 174.9,
-        "price_last_updated": "2026-12-23T15:35:47.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T12:05:35.000Z"
       },
       "B7_PREMIUM": {
-        "price": 184.9,
-        "price_last_updated": "2026-12-23T15:35:47.000Z"
+        "price": 183.9,
+        "price_last_updated": "2027-01-02T12:05:35.000Z"
       }
     }
   },
@@ -171106,8 +171106,8 @@
         "price_last_updated": "2026-12-31T10:51:31.000Z"
       },
       "B7_STANDARD": {
-        "price": 171.9,
-        "price_last_updated": "2026-12-27T14:41:42.000Z"
+        "price": 170.9,
+        "price_last_updated": "2027-01-02T15:30:47.000Z"
       }
     }
   },
@@ -171490,8 +171490,8 @@
         "price_last_updated": "2026-12-23T06:41:09.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-23T06:41:09.000Z"
+        "price": 178.9,
+        "price_last_updated": "2027-01-02T07:11:16.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -173488,12 +173488,12 @@
     "node_id": "ebf0579aff5ee80d3e4d61330fb97144618bc268b8c63f522854e56de6bdd856",
     "prices": {
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-18T11:11:13.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T10:06:26.000Z"
       },
       "B7_STANDARD": {
-        "price": 184.9,
-        "price_last_updated": "2026-12-18T11:11:13.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T10:06:26.000Z"
       }
     }
   },
@@ -173654,12 +173654,12 @@
         "price_last_updated": "2026-12-08T14:35:03.000Z"
       },
       "E10": {
-        "price": 148.9,
-        "price_last_updated": "2026-12-23T11:52:04.000Z"
+        "price": 147.9,
+        "price_last_updated": "2027-01-02T11:54:09.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-17T17:14:04.000Z"
+        "price": 177.9,
+        "price_last_updated": "2027-01-02T11:54:09.000Z"
       },
       "B7_PREMIUM": {
         "price": 204.9,
@@ -173720,12 +173720,12 @@
     "node_id": "ec2939df84ad8c801eeda5e90521b5a5cf8fda3dc0a7a60c8d464b49203e5111",
     "prices": {
       "E10": {
-        "price": 141.8,
-        "price_last_updated": "2026-12-24T10:00:06.000Z"
+        "price": 145.8,
+        "price_last_updated": "2027-01-02T11:37:01.000Z"
       },
       "B7_STANDARD": {
-        "price": 176.8,
-        "price_last_updated": "2026-12-24T10:00:06.000Z"
+        "price": 175.8,
+        "price_last_updated": "2027-01-02T11:09:59.000Z"
       }
     }
   },
@@ -175800,20 +175800,20 @@
     "node_id": "eef255fb6c9b3d7e403e96b4ed7ee688d9844b37ef9a973765fd5a86ff65098f",
     "prices": {
       "E5": {
-        "price": 162.7,
-        "price_last_updated": "2026-12-12T16:58:05.000Z"
+        "price": 160.7,
+        "price_last_updated": "2027-01-02T12:11:12.000Z"
       },
       "E10": {
-        "price": 147.7,
-        "price_last_updated": "2026-12-12T16:58:05.000Z"
+        "price": 145.7,
+        "price_last_updated": "2027-01-02T12:11:12.000Z"
       },
       "B7_STANDARD": {
-        "price": 181.7,
-        "price_last_updated": "2026-12-12T16:58:05.000Z"
+        "price": 175.7,
+        "price_last_updated": "2027-01-02T12:11:12.000Z"
       },
       "B7_PREMIUM": {
-        "price": 196.7,
-        "price_last_updated": "2026-12-12T16:58:05.000Z"
+        "price": 190.7,
+        "price_last_updated": "2027-01-02T12:11:12.000Z"
       }
     }
   },
@@ -177646,8 +177646,8 @@
         "price_last_updated": "2026-12-21T16:20:25.000Z"
       },
       "B7_STANDARD": {
-        "price": 177.9,
-        "price_last_updated": "2026-12-30T14:58:29.000Z"
+        "price": 176.9,
+        "price_last_updated": "2027-01-02T11:50:12.000Z"
       },
       "B7_PREMIUM": {
         "price": 199.9,
@@ -177912,12 +177912,12 @@
         "price_last_updated": "2026-12-30T07:56:29.633Z"
       },
       "E10": {
-        "price": 138.7,
-        "price_last_updated": "2026-12-30T07:56:29.633Z"
+        "price": 137.7,
+        "price_last_updated": "2027-01-02T15:35:00.869Z"
       },
       "B7_STANDARD": {
-        "price": 169.7,
-        "price_last_updated": "2026-12-28T06:57:13.451Z"
+        "price": 168.7,
+        "price_last_updated": "2027-01-02T15:35:00.869Z"
       },
       "B7_PREMIUM": {
         "price": 181.9,
@@ -178292,20 +178292,20 @@
     "node_id": "f31a5c0746950b14780d9aa764b146c3f5c9cf799319947574a04be648b704cf",
     "prices": {
       "E5": {
-        "price": 148.9,
-        "price_last_updated": "2026-12-18T16:54:15.000Z"
+        "price": 151.9,
+        "price_last_updated": "2027-01-02T12:02:55.000Z"
       },
       "E10": {
-        "price": 140.9,
-        "price_last_updated": "2026-12-18T16:54:15.000Z"
+        "price": 143.9,
+        "price_last_updated": "2027-01-02T12:02:55.000Z"
       },
       "B7_STANDARD": {
-        "price": 170.9,
-        "price_last_updated": "2026-12-18T16:54:15.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T12:02:55.000Z"
       },
       "B7_PREMIUM": {
-        "price": 178.9,
-        "price_last_updated": "2026-12-18T16:54:15.000Z"
+        "price": 181.9,
+        "price_last_updated": "2027-01-02T12:02:55.000Z"
       }
     }
   },
@@ -179182,8 +179182,8 @@
         "price_last_updated": "2026-12-26T09:20:19.000Z"
       },
       "B7_STANDARD": {
-        "price": 173.6,
-        "price_last_updated": "2026-12-26T09:20:19.000Z"
+        "price": 171.6,
+        "price_last_updated": "2027-01-02T09:00:22.000Z"
       }
     }
   },
@@ -180118,12 +180118,12 @@
         "price_last_updated": "2026-12-22T11:56:39.269Z"
       },
       "E10": {
-        "price": 142.9,
-        "price_last_updated": "2026-12-28T06:57:13.467Z"
+        "price": 139.9,
+        "price_last_updated": "2027-01-02T15:31:42.083Z"
       },
       "B7_STANDARD": {
-        "price": 176.9,
-        "price_last_updated": "2026-12-31T12:06:42.080Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T15:31:42.083Z"
       },
       "B7_PREMIUM": {
         "price": 194.9,
@@ -182722,12 +182722,12 @@
     "node_id": "f9457c2cc801807f14b301545a644bf119c53ec5a9d4d409ef2347f00b1e5e72",
     "prices": {
       "E5": {
-        "price": 167.9,
-        "price_last_updated": "2026-12-31T09:00:01.000Z"
+        "price": 166.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "E10": {
-        "price": 146.9,
-        "price_last_updated": "2026-12-31T09:00:01.000Z"
+        "price": 145.9,
+        "price_last_updated": "2027-01-02T09:00:05.000Z"
       },
       "B7_STANDARD": {
         "price": 178.9,
@@ -183646,12 +183646,12 @@
         "price_last_updated": "2026-12-17T16:09:04.000Z"
       },
       "E10": {
-        "price": 142.9,
-        "price_last_updated": "2026-12-23T14:42:54.000Z"
+        "price": 141.9,
+        "price_last_updated": "2027-01-02T12:06:31.000Z"
       },
       "B7_STANDARD": {
-        "price": 173.9,
-        "price_last_updated": "2026-12-23T14:42:54.000Z"
+        "price": 171.9,
+        "price_last_updated": "2027-01-02T12:06:31.000Z"
       }
     }
   },
@@ -184636,12 +184636,12 @@
         "price_last_updated": "2026-12-18T08:38:06.000Z"
       },
       "E10": {
-        "price": 152.9,
-        "price_last_updated": "2026-12-18T08:38:06.000Z"
+        "price": 151.9,
+        "price_last_updated": "2027-01-02T08:57:00.000Z"
       },
       "B7_STANDARD": {
-        "price": 187.9,
-        "price_last_updated": "2026-12-18T08:38:06.000Z"
+        "price": 186.9,
+        "price_last_updated": "2027-01-02T08:57:00.000Z"
       }
     }
   },
@@ -186220,12 +186220,12 @@
         "price_last_updated": "2026-12-17T09:49:06.000Z"
       },
       "E10": {
-        "price": 149.9,
-        "price_last_updated": "2026-12-17T09:49:06.000Z"
+        "price": 143.9,
+        "price_last_updated": "2027-01-02T12:00:10.000Z"
       },
       "B7_STANDARD": {
-        "price": 179.9,
-        "price_last_updated": "2026-12-17T09:49:06.000Z"
+        "price": 173.9,
+        "price_last_updated": "2027-01-02T12:00:10.000Z"
       }
     }
   },
@@ -187992,12 +187992,12 @@
     "node_id": "ffb68ee57251fb3a7706600d4cfed34978399fd9e5aecbd9fbee8995a33a67bf",
     "prices": {
       "E5": {
-        "price": 158.9,
-        "price_last_updated": "2026-12-18T06:39:13.000Z"
+        "price": 157.9,
+        "price_last_updated": "2027-01-02T06:58:52.000Z"
       },
       "E10": {
-        "price": 146.9,
-        "price_last_updated": "2026-12-18T06:39:13.000Z"
+        "price": 145.9,
+        "price_last_updated": "2027-01-02T06:58:52.000Z"
       },
       "B7_STANDARD": {
         "price": 175.9,
